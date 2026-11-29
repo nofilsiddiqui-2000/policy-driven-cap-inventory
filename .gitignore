@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# outbox files from local test runs (the ones inside results/ and extra-runs/ are kept as produced)
+/outbox.db
+/*.db-journal

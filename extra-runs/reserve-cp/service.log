@@ -1,0 +1,64 @@
+2026-11-29T05:20:41.877Z policy /mnt/d/Concordia/Fall 2026/COEN 6313 POC/Assignments/Assignment_2/submission/tests/policies/reserve-cp.yaml: {"detection": {"heartbeat_ms": 1000, "server_selection_ms": 1000, "socket_timeout_ms": 1500}, "operations": {"view_stock": {"mode": "ap"}, "reserve": {"mode": "cp"}, "release": {"mode": "cp"}, "restock": {"mode": "cp"}}}
+2026-11-29T05:20:41.878Z outbox /mnt/d/Concordia/Fall 2026/COEN 6313 POC/Assignments/Assignment_2/submission/extra-runs/reserve-cp/outbox.db: 0 pending write(s) from before
+2026-11-29T05:20:42.853Z driver: primary reachable
+2026-11-29T05:20:42.881Z primary reachable at start-up
+2026-11-29T05:20:42.882Z listening on http://127.0.0.1:5000
+ * Serving Flask app 'inventory_service'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [29/Nov/2026 00:20:43] "GET /policy HTTP/1.1" 200 -
+2026-11-29T05:20:45.855Z driver: primary no longer reachable
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 503 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:20:46] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:20:47] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:20:48] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:20:49] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:20:53] "GET /stats HTTP/1.1" 200 -

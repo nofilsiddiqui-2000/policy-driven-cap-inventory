@@ -1,0 +1,3 @@
+{"detection": {"heartbeat_ms": 1000, "server_selection_ms": 1000, "socket_timeout_ms": 1500},
+ "operations": {"view_stock": {"mode": "ap"}, "reserve": {"mode": "ap"},
+                "release": {"mode": "ap"}, "restock": {"mode": "ap"}}}

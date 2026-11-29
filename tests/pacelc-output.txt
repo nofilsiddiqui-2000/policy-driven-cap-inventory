@@ -1,0 +1,17 @@
+1. Through the service, no partition, n=300 each: median / p95 latency in ms
+
+   operation               all cp            all ap
+   view_stock       1.44 /   1.97     1.50 /   2.09
+   reserve          5.76 /   7.58     5.88 /   7.58
+   release          6.00 /   7.83     5.68 /   7.45
+   restock          6.36 /   8.34     6.52 /   8.21
+
+2. Directly with the driver, no partition, n=300 each
+
+   read                                             median / p95 ms
+   majority read from the primary (our cp and ap)     0.28 /   0.39
+   local read from member C (an else-latency ap)      0.27 /   0.37
+
+   write, then read C at once                      write median/p95  stale reads on C
+   w:majority (what every write here uses)            3.43 /   5.06     0/300 ( 0.0 %)
+   w:1                                                0.47 /   0.66   300/300 (100.0 %)

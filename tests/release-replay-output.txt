@@ -1,0 +1,10 @@
+[  0.1s] seeded bike-007: available 100, sold 0
+[  1.5s] service started with tests/policies/all-ap.json
+[  1.5s] partition on
+[  6.4s] PASS  release and restock during the partition answered 202  [202, 202]
+[  6.5s] partition off
+[  9.5s] PASS  replayed release is cancelled  reason: sold < qty at replay
+[  9.5s] PASS  replayed restock is applied  
+[  9.5s] primary after replay: available=101 sold=0 version=1
+
+all passed

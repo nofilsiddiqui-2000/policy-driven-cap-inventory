@@ -1,0 +1,1837 @@
+{
+ "times": {
+  "start": 1795929611.686973,
+  "on": 1795929613.2144008,
+  "majority_start": 1795929615.2153366,
+  "off": 1795929623.1051836,
+  "drained": 1795929625.7996113
+ },
+ "policy": {
+  "detection": {
+   "heartbeat_ms": 1000,
+   "server_selection_ms": 1000,
+   "socket_timeout_ms": 1500
+  },
+  "operations": {
+   "release": {
+    "mode": "cp"
+   },
+   "reserve": {
+    "mode": "ap"
+   },
+   "restock": {
+    "mode": "cp"
+   },
+   "view_stock": {
+    "mode": "ap"
+   }
+  }
+ },
+ "minority": [
+  {
+   "kind": "reserve",
+   "t": 1795929615.215828,
+   "ms": 1893.3,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.091Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-20dc50db",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2170663,
+   "ms": 1294.8,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.493Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-57e67bdd",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2183335,
+   "ms": 1544.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.745Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-e247a790",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.221126,
+   "ms": 1360.3,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.566Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-ba9204fa",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2205045,
+   "ms": 1304.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.511Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-48f7663b",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2213132,
+   "ms": 1871.3,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.074Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-55065d90",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2221186,
+   "ms": 1508.5,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.713Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-a69ea3bc",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2243943,
+   "ms": 1396.1,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.605Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-ff44ec03",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2252228,
+   "ms": 1663.4,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.872Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-1a29b5e6",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.226243,
+   "ms": 1746.8,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.956Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-6100baf2",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.227668,
+   "ms": 1406.7,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.619Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-0965a4fe",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.22882,
+   "ms": 1418.7,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.633Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-5fe878fc",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2300382,
+   "ms": 1323.7,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.538Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-dcc7e08c",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2308567,
+   "ms": 1308.8,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.524Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-c568cdc4",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2338629,
+   "ms": 1450.2,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.665Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-91dc88dd",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2336173,
+   "ms": 1463.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.683Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-663df9fe",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2355368,
+   "ms": 1331.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.552Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-e31b0176",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2349942,
+   "ms": 1431.3,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.646Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-c8c30d9c",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2377317,
+   "ms": 1555.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.777Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-eaee0358",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2374992,
+   "ms": 1476.8,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.696Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-3d916a8e",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2393906,
+   "ms": 1538.8,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.762Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-bb0b2e98",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2410412,
+   "ms": 1505.8,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.729Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-08e22503",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.240617,
+   "ms": 1633.0,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.855Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-d7132d2d",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2417474,
+   "ms": 1582.6,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.805Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-c6de3472",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2442114,
+   "ms": 1562.3,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.792Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-08cf1dd7",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2468033,
+   "ms": 1348.0,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.580Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-bd5714d4",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2477462,
+   "ms": 1608.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.839Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-7f3b3a82",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.249341,
+   "ms": 1590.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.823Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-23c37f33",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2502987,
+   "ms": 1653.6,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.887Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-00f69237",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2515445,
+   "ms": 1689.2,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.922Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-953d0c8d",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2530077,
+   "ms": 1669.9,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.902Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-7dc7c497",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2540832,
+   "ms": 1703.6,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.939Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-98fb36b3",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2558146,
+   "ms": 1750.6,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.988Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-1ef751c4",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2559211,
+   "ms": 1869.0,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.108Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-78c22930",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2564833,
+   "ms": 1350.0,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.594Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-43f73516",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2569897,
+   "ms": 1766.7,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.005Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-3f39080c",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2582672,
+   "ms": 1731.5,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:16.972Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-8ad815b1",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2601812,
+   "ms": 1781.0,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.022Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-a050357c",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2624485,
+   "ms": 1812.7,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.056Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-7ac27c37",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "reserve",
+   "t": 1795929615.2620087,
+   "ms": 1795.3,
+   "code": 202,
+   "retry_after": null,
+   "body": {
+    "accepted_at": "2026-11-29T05:20:17.040Z",
+    "message": "accepted; will be applied when the primary is reachable, or cancelled (see shop.compensations) if stock no longer allows it",
+    "op_id": "reserve-69c7ab20",
+    "operation": "reserve",
+    "qty": 1,
+    "status": "pending"
+   }
+  },
+  {
+   "kind": "release",
+   "t": 1795929615.2629354,
+   "ms": 1238.0,
+   "code": 503,
+   "retry_after": "5",
+   "body": {
+    "message": "primary unreachable (ServerSelectionTimeoutError); release is cp",
+    "op_id": "release-87073fbe",
+    "retry_after_s": 5,
+    "status": "unavailable"
+   }
+  },
+  {
+   "kind": "release",
+   "t": 1795929615.264474,
+   "ms": 1236.6,
+   "code": 503,
+   "retry_after": "5",
+   "body": {
+    "message": "primary unreachable (ServerSelectionTimeoutError); release is cp",
+    "op_id": "release-58958934",
+    "retry_after_s": 5,
+    "status": "unavailable"
+   }
+  },
+  {
+   "kind": "release",
+   "t": 1795929615.2655563,
+   "ms": 1236.0,
+   "code": 503,
+   "retry_after": "5",
+   "body": {
+    "message": "primary unreachable (ServerSelectionTimeoutError); release is cp",
+    "op_id": "release-4e1b36f9",
+    "retry_after_s": 5,
+    "status": "unavailable"
+   }
+  },
+  {
+   "kind": "restock",
+   "t": 1795929615.2673728,
+   "ms": 1234.8,
+   "code": 503,
+   "retry_after": "5",
+   "body": {
+    "message": "primary unreachable (ServerSelectionTimeoutError); restock is cp",
+    "op_id": "restock-cf4342fe",
+    "retry_after_s": 5,
+    "status": "unavailable"
+   }
+  },
+  {
+   "kind": "restock",
+   "t": 1795929615.2681088,
+   "ms": 1233.7,
+   "code": 503,
+   "retry_after": "5",
+   "body": {
+    "message": "primary unreachable (ServerSelectionTimeoutError); restock is cp",
+    "op_id": "restock-73577004",
+    "retry_after_s": 5,
+    "status": "unavailable"
+   }
+  },
+  {
+   "kind": "restock",
+   "t": 1795929615.2687972,
+   "ms": 1233.3,
+   "code": 503,
+   "retry_after": "5",
+   "body": {
+    "message": "primary unreachable (ServerSelectionTimeoutError); restock is cp",
+    "op_id": "restock-d1e1b7d8",
+    "retry_after_s": 5,
+    "status": "unavailable"
+   }
+  },
+  {
+   "kind": "view_stock",
+   "t": 1795929615.7154431,
+   "ms": 1411.6,
+   "code": 200,
+   "retry_after": null,
+   "body": {
+    "available": 100,
+    "consistency": "possibly stale",
+    "item_id": "bike-007",
+    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
+    "pending_ops": 40,
+    "primary_unreachable_since": "2026-11-29T05:20:15.975Z",
+    "sold": 0,
+    "source": "a reachable member (primary out of reach)",
+    "status": "ok",
+    "version": 0
+   }
+  },
+  {
+   "kind": "view_stock",
+   "t": 1795929617.1271212,
+   "ms": 3.5,
+   "code": 200,
+   "retry_after": null,
+   "body": {
+    "available": 100,
+    "consistency": "possibly stale",
+    "item_id": "bike-007",
+    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
+    "pending_ops": 40,
+    "primary_unreachable_since": "2026-11-29T05:20:15.975Z",
+    "sold": 0,
+    "source": "a reachable member (primary out of reach)",
+    "status": "ok",
+    "version": 0
+   }
+  },
+  {
+   "kind": "view_stock",
+   "t": 1795929617.71544,
+   "ms": 5.2,
+   "code": 200,
+   "retry_after": null,
+   "body": {
+    "available": 100,
+    "consistency": "possibly stale",
+    "item_id": "bike-007",
+    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
+    "pending_ops": 40,
+    "primary_unreachable_since": "2026-11-29T05:20:15.975Z",
+    "sold": 0,
+    "source": "a reachable member (primary out of reach)",
+    "status": "ok",
+    "version": 0
+   }
+  },
+  {
+   "kind": "view_stock",
+   "t": 1795929618.7154799,
+   "ms": 5.1,
+   "code": 200,
+   "retry_after": null,
+   "body": {
+    "available": 100,
+    "consistency": "possibly stale",
+    "item_id": "bike-007",
+    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
+    "pending_ops": 40,
+    "primary_unreachable_since": "2026-11-29T05:20:15.975Z",
+    "sold": 0,
+    "source": "a reachable member (primary out of reach)",
+    "status": "ok",
+    "version": 0
+   }
+  },
+  {
+   "kind": "view_stock",
+   "t": 1795929619.716355,
+   "ms": 4.9,
+   "code": 200,
+   "retry_after": null,
+   "body": {
+    "available": 100,
+    "consistency": "possibly stale",
+    "item_id": "bike-007",
+    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
+    "pending_ops": 40,
+    "primary_unreachable_since": "2026-11-29T05:20:15.975Z",
+    "sold": 0,
+    "source": "a reachable member (primary out of reach)",
+    "status": "ok",
+    "version": 0
+   }
+  }
+ ],
+ "majority": {
+  "start": 1795929615.430893,
+  "reservations": [
+   {
+    "op_id": "maj-000-3df60d",
+    "status": "confirmed",
+    "ms": 24.1
+   },
+   {
+    "op_id": "maj-001-eb2a06",
+    "status": "confirmed",
+    "ms": 5.6
+   },
+   {
+    "op_id": "maj-002-594d7a",
+    "status": "confirmed",
+    "ms": 4.4
+   },
+   {
+    "op_id": "maj-003-2183a2",
+    "status": "confirmed",
+    "ms": 4.3
+   },
+   {
+    "op_id": "maj-004-72ec7c",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-005-62df4c",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-006-2ac520",
+    "status": "confirmed",
+    "ms": 13.2
+   },
+   {
+    "op_id": "maj-007-e81cd6",
+    "status": "confirmed",
+    "ms": 5.6
+   },
+   {
+    "op_id": "maj-008-b2f89a",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-009-4d9930",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-010-1b6f7a",
+    "status": "confirmed",
+    "ms": 8.0
+   },
+   {
+    "op_id": "maj-011-33a156",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-012-3092d0",
+    "status": "confirmed",
+    "ms": 4.6
+   },
+   {
+    "op_id": "maj-013-ece4cf",
+    "status": "confirmed",
+    "ms": 6.2
+   },
+   {
+    "op_id": "maj-014-cdef3e",
+    "status": "confirmed",
+    "ms": 6.7
+   },
+   {
+    "op_id": "maj-015-925640",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-016-00be89",
+    "status": "confirmed",
+    "ms": 4.4
+   },
+   {
+    "op_id": "maj-017-e3f8c5",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-018-408690",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-019-a705a4",
+    "status": "confirmed",
+    "ms": 4.0
+   },
+   {
+    "op_id": "maj-020-014b5c",
+    "status": "confirmed",
+    "ms": 5.9
+   },
+   {
+    "op_id": "maj-021-6dba18",
+    "status": "confirmed",
+    "ms": 4.4
+   },
+   {
+    "op_id": "maj-022-998c79",
+    "status": "confirmed",
+    "ms": 6.7
+   },
+   {
+    "op_id": "maj-023-f06a70",
+    "status": "confirmed",
+    "ms": 4.6
+   },
+   {
+    "op_id": "maj-024-4155cc",
+    "status": "confirmed",
+    "ms": 4.6
+   },
+   {
+    "op_id": "maj-025-c500f7",
+    "status": "confirmed",
+    "ms": 4.4
+   },
+   {
+    "op_id": "maj-026-8d1dd5",
+    "status": "confirmed",
+    "ms": 6.9
+   },
+   {
+    "op_id": "maj-027-6b538b",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-028-9e2b48",
+    "status": "confirmed",
+    "ms": 5.6
+   },
+   {
+    "op_id": "maj-029-0cd0af",
+    "status": "confirmed",
+    "ms": 4.6
+   },
+   {
+    "op_id": "maj-030-a30aa5",
+    "status": "confirmed",
+    "ms": 5.6
+   },
+   {
+    "op_id": "maj-031-af437b",
+    "status": "confirmed",
+    "ms": 4.8
+   },
+   {
+    "op_id": "maj-032-f7a715",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-033-34ba84",
+    "status": "confirmed",
+    "ms": 6.1
+   },
+   {
+    "op_id": "maj-034-5e057d",
+    "status": "confirmed",
+    "ms": 5.5
+   },
+   {
+    "op_id": "maj-035-775e96",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-036-6c3030",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-037-deb8a4",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-038-c0ef63",
+    "status": "confirmed",
+    "ms": 6.6
+   },
+   {
+    "op_id": "maj-039-43aca7",
+    "status": "confirmed",
+    "ms": 5.9
+   },
+   {
+    "op_id": "maj-040-e64abf",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-041-2ad5b6",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-042-fe4ed7",
+    "status": "confirmed",
+    "ms": 4.2
+   },
+   {
+    "op_id": "maj-043-2bfcd2",
+    "status": "confirmed",
+    "ms": 4.6
+   },
+   {
+    "op_id": "maj-044-8115b9",
+    "status": "confirmed",
+    "ms": 4.8
+   },
+   {
+    "op_id": "maj-045-ef9710",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-046-9c30a7",
+    "status": "confirmed",
+    "ms": 7.3
+   },
+   {
+    "op_id": "maj-047-4caa45",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-048-b90a1c",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-049-9aaf5e",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-050-897540",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-051-823180",
+    "status": "confirmed",
+    "ms": 4.8
+   },
+   {
+    "op_id": "maj-052-186238",
+    "status": "confirmed",
+    "ms": 5.8
+   },
+   {
+    "op_id": "maj-053-37f48d",
+    "status": "confirmed",
+    "ms": 4.3
+   },
+   {
+    "op_id": "maj-054-ef84d4",
+    "status": "confirmed",
+    "ms": 5.4
+   },
+   {
+    "op_id": "maj-055-84415b",
+    "status": "confirmed",
+    "ms": 4.2
+   },
+   {
+    "op_id": "maj-056-640af0",
+    "status": "confirmed",
+    "ms": 4.2
+   },
+   {
+    "op_id": "maj-057-4f0c50",
+    "status": "confirmed",
+    "ms": 4.2
+   },
+   {
+    "op_id": "maj-058-8e0ebc",
+    "status": "confirmed",
+    "ms": 6.6
+   },
+   {
+    "op_id": "maj-059-c77986",
+    "status": "confirmed",
+    "ms": 4.4
+   },
+   {
+    "op_id": "maj-060-55830f",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-061-a9e334",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-062-074476",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-063-170824",
+    "status": "confirmed",
+    "ms": 4.6
+   },
+   {
+    "op_id": "maj-064-f6a1d7",
+    "status": "confirmed",
+    "ms": 6.5
+   },
+   {
+    "op_id": "maj-065-cc5523",
+    "status": "confirmed",
+    "ms": 6.8
+   },
+   {
+    "op_id": "maj-066-5966b0",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-067-1cfb9f",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-068-ee7654",
+    "status": "confirmed",
+    "ms": 4.5
+   },
+   {
+    "op_id": "maj-069-eafb92",
+    "status": "confirmed",
+    "ms": 4.4
+   }
+  ],
+  "primary_samples": [
+   [
+    1795929615.4367723,
+    100,
+    0
+   ],
+   [
+    1795929615.487715,
+    99,
+    1
+   ],
+   [
+    1795929615.5388167,
+    98,
+    2
+   ],
+   [
+    1795929615.5896466,
+    97,
+    3
+   ],
+   [
+    1795929615.6404579,
+    96,
+    4
+   ],
+   [
+    1795929615.691416,
+    95,
+    5
+   ],
+   [
+    1795929615.742107,
+    94,
+    6
+   ],
+   [
+    1795929615.7931862,
+    94,
+    6
+   ],
+   [
+    1795929615.8441682,
+    93,
+    7
+   ],
+   [
+    1795929615.8950696,
+    92,
+    8
+   ],
+   [
+    1795929615.9459178,
+    91,
+    9
+   ],
+   [
+    1795929615.996765,
+    90,
+    10
+   ],
+   [
+    1795929616.0478776,
+    89,
+    11
+   ],
+   [
+    1795929616.0989022,
+    88,
+    12
+   ],
+   [
+    1795929616.1497488,
+    87,
+    13
+   ],
+   [
+    1795929616.2006388,
+    86,
+    14
+   ],
+   [
+    1795929616.251366,
+    85,
+    15
+   ],
+   [
+    1795929616.302123,
+    84,
+    16
+   ],
+   [
+    1795929616.353013,
+    83,
+    17
+   ],
+   [
+    1795929616.4036894,
+    83,
+    17
+   ],
+   [
+    1795929616.4549599,
+    82,
+    18
+   ],
+   [
+    1795929616.505907,
+    81,
+    19
+   ],
+   [
+    1795929616.5568597,
+    80,
+    20
+   ],
+   [
+    1795929616.607731,
+    79,
+    21
+   ],
+   [
+    1795929616.6590056,
+    78,
+    22
+   ],
+   [
+    1795929616.7100537,
+    77,
+    23
+   ],
+   [
+    1795929616.761198,
+    76,
+    24
+   ],
+   [
+    1795929616.8127708,
+    75,
+    25
+   ],
+   [
+    1795929616.8639066,
+    74,
+    26
+   ],
+   [
+    1795929616.9155629,
+    73,
+    27
+   ],
+   [
+    1795929616.966592,
+    72,
+    28
+   ],
+   [
+    1795929617.0173635,
+    71,
+    29
+   ],
+   [
+    1795929617.0682383,
+    71,
+    29
+   ],
+   [
+    1795929617.1194189,
+    70,
+    30
+   ],
+   [
+    1795929617.1705608,
+    69,
+    31
+   ],
+   [
+    1795929617.2217193,
+    68,
+    32
+   ],
+   [
+    1795929617.2729354,
+    67,
+    33
+   ],
+   [
+    1795929617.324373,
+    66,
+    34
+   ],
+   [
+    1795929617.3754947,
+    65,
+    35
+   ],
+   [
+    1795929617.4265385,
+    64,
+    36
+   ],
+   [
+    1795929617.477563,
+    63,
+    37
+   ],
+   [
+    1795929617.5285816,
+    62,
+    38
+   ],
+   [
+    1795929617.57964,
+    61,
+    39
+   ],
+   [
+    1795929617.6304047,
+    60,
+    40
+   ],
+   [
+    1795929617.6810682,
+    59,
+    41
+   ],
+   [
+    1795929617.7318914,
+    59,
+    41
+   ],
+   [
+    1795929617.7828925,
+    58,
+    42
+   ],
+   [
+    1795929617.833955,
+    57,
+    43
+   ],
+   [
+    1795929617.8851752,
+    56,
+    44
+   ],
+   [
+    1795929617.9363627,
+    55,
+    45
+   ],
+   [
+    1795929617.98716,
+    54,
+    46
+   ],
+   [
+    1795929618.038033,
+    53,
+    47
+   ],
+   [
+    1795929618.0889556,
+    52,
+    48
+   ],
+   [
+    1795929618.139749,
+    51,
+    49
+   ],
+   [
+    1795929618.1904664,
+    50,
+    50
+   ],
+   [
+    1795929618.2411795,
+    49,
+    51
+   ],
+   [
+    1795929618.2919211,
+    48,
+    52
+   ],
+   [
+    1795929618.3425202,
+    48,
+    52
+   ],
+   [
+    1795929618.3934073,
+    47,
+    53
+   ],
+   [
+    1795929618.444375,
+    46,
+    54
+   ],
+   [
+    1795929618.4952114,
+    45,
+    55
+   ],
+   [
+    1795929618.5462196,
+    44,
+    56
+   ],
+   [
+    1795929618.5971055,
+    43,
+    57
+   ],
+   [
+    1795929618.6479225,
+    42,
+    58
+   ],
+   [
+    1795929618.6988537,
+    41,
+    59
+   ],
+   [
+    1795929618.7496572,
+    40,
+    60
+   ],
+   [
+    1795929618.800615,
+    39,
+    61
+   ],
+   [
+    1795929618.8513777,
+    38,
+    62
+   ],
+   [
+    1795929618.902187,
+    37,
+    63
+   ],
+   [
+    1795929618.952873,
+    36,
+    64
+   ],
+   [
+    1795929619.0048382,
+    35,
+    65
+   ],
+   [
+    1795929619.0561364,
+    35,
+    65
+   ],
+   [
+    1795929619.1073797,
+    34,
+    66
+   ],
+   [
+    1795929619.158283,
+    33,
+    67
+   ],
+   [
+    1795929619.2090797,
+    32,
+    68
+   ],
+   [
+    1795929619.2599845,
+    31,
+    69
+   ],
+   [
+    1795929619.3108873,
+    30,
+    70
+   ],
+   [
+    1795929619.3616827,
+    30,
+    70
+   ],
+   [
+    1795929619.4129183,
+    30,
+    70
+   ],
+   [
+    1795929619.4648063,
+    30,
+    70
+   ],
+   [
+    1795929619.5171793,
+    30,
+    70
+   ],
+   [
+    1795929619.5692885,
+    30,
+    70
+   ],
+   [
+    1795929619.62062,
+    30,
+    70
+   ],
+   [
+    1795929619.6730685,
+    30,
+    70
+   ],
+   [
+    1795929619.723857,
+    30,
+    70
+   ],
+   [
+    1795929619.775032,
+    30,
+    70
+   ],
+   [
+    1795929619.8271458,
+    30,
+    70
+   ],
+   [
+    1795929619.8789825,
+    30,
+    70
+   ],
+   [
+    1795929619.930609,
+    30,
+    70
+   ],
+   [
+    1795929619.981823,
+    30,
+    70
+   ],
+   [
+    1795929620.033012,
+    30,
+    70
+   ],
+   [
+    1795929620.0847943,
+    30,
+    70
+   ],
+   [
+    1795929620.1360915,
+    30,
+    70
+   ],
+   [
+    1795929620.1878712,
+    30,
+    70
+   ],
+   [
+    1795929620.2391543,
+    30,
+    70
+   ],
+   [
+    1795929620.2911367,
+    30,
+    70
+   ],
+   [
+    1795929620.342956,
+    30,
+    70
+   ],
+   [
+    1795929620.3949144,
+    30,
+    70
+   ],
+   [
+    1795929620.4460638,
+    30,
+    70
+   ],
+   [
+    1795929620.497802,
+    30,
+    70
+   ],
+   [
+    1795929620.5497568,
+    30,
+    70
+   ],
+   [
+    1795929620.6023266,
+    30,
+    70
+   ],
+   [
+    1795929620.6544857,
+    30,
+    70
+   ],
+   [
+    1795929620.7057552,
+    30,
+    70
+   ],
+   [
+    1795929620.756913,
+    30,
+    70
+   ],
+   [
+    1795929620.808635,
+    30,
+    70
+   ],
+   [
+    1795929620.860214,
+    30,
+    70
+   ],
+   [
+    1795929620.9125674,
+    30,
+    70
+   ],
+   [
+    1795929620.9644003,
+    30,
+    70
+   ],
+   [
+    1795929621.0155652,
+    30,
+    70
+   ],
+   [
+    1795929621.0674007,
+    30,
+    70
+   ],
+   [
+    1795929621.1191459,
+    30,
+    70
+   ],
+   [
+    1795929621.1709206,
+    30,
+    70
+   ],
+   [
+    1795929621.222164,
+    30,
+    70
+   ],
+   [
+    1795929621.273526,
+    30,
+    70
+   ],
+   [
+    1795929621.3248656,
+    30,
+    70
+   ],
+   [
+    1795929621.3765142,
+    30,
+    70
+   ],
+   [
+    1795929621.4281735,
+    30,
+    70
+   ]
+  ]
+ },
+ "stats": {
+  "outbox_pending": 0,
+  "outbox_pending_by_operation": {},
+  "primary_reachable": true,
+  "primary_unreachable_since": null,
+  "replay": {
+   "release": {
+    "applied": 0,
+    "compensated": 0
+   },
+   "reserve": {
+    "applied": 30,
+    "compensated": 10
+   },
+   "restock": {
+    "applied": 0,
+    "compensated": 0
+   }
+  },
+  "requests": {
+   "release/cp": {
+    "503": 3
+   },
+   "reserve/ap": {
+    "202": 40
+   },
+   "restock/cp": {
+    "503": 3
+   },
+   "view_stock/ap": {
+    "200": 5
+   }
+  }
+ },
+ "final": {
+  "_id": "bike-007",
+  "name": "Soothe Electric bike",
+  "available": 0,
+  "sold": 100,
+  "version": 100
+ },
+ "compensations_sample": [
+  {
+   "_id": "reserve-6100baf2",
+   "operation": "reserve",
+   "item_id": "bike-007",
+   "qty": 1,
+   "reason": "available < qty at replay",
+   "state_at_replay": {
+    "available": 0,
+    "sold": 100,
+    "version": 100
+   },
+   "accepted_at": "2026-11-29 05:20:16.956000",
+   "compensated_at": "2026-11-29 05:20:25.585000"
+  },
+  {
+   "_id": "reserve-8ad815b1",
+   "operation": "reserve",
+   "item_id": "bike-007",
+   "qty": 1,
+   "reason": "available < qty at replay",
+   "state_at_replay": {
+    "available": 0,
+    "sold": 100,
+    "version": 100
+   },
+   "accepted_at": "2026-11-29 05:20:16.972000",
+   "compensated_at": "2026-11-29 05:20:25.629000"
+  },
+  {
+   "_id": "reserve-1ef751c4",
+   "operation": "reserve",
+   "item_id": "bike-007",
+   "qty": 1,
+   "reason": "available < qty at replay",
+   "state_at_replay": {
+    "available": 0,
+    "sold": 100,
+    "version": 100
+   },
+   "accepted_at": "2026-11-29 05:20:16.988000",
+   "compensated_at": "2026-11-29 05:20:25.647000"
+  }
+ ]
+}
