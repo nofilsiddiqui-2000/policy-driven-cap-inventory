@@ -9,6 +9,7 @@ partition is set by a policy file that the service owner writes (R3), not by the
 | `policy-pmix.yaml` | D2 | the P-MIX policy, exactly as run |
 | `results/` | D3 | output of the marked run, unedited: `results.md`, `raw.json`, `service.log` (plus `majority.json` and `outbox.db`, also written by the driver) |
 | `design-note.pdf` | D4 | the design note (T4), 2 pages; `design-note.md` is the same text |
+| `AI_USE.md` | D1 | which AI tool I used and for what |
 | `extra-runs/` | – | two more runs of the same driver cited in the design note: `reserve-cp` (P-MIX with `reserve: cp`) and `all-ap` (every operation `ap`) |
 | `tests/` | – | the checks used during development and for the design note (below), with saved outputs |
 
@@ -104,6 +105,4 @@ and `/stats` are new.
 
 ## Use of AI tools
 
-I used Claude Code (Anthropic) to help me understand the requirements and the lab, to write and
-test the code, and to draft the design note. I followed each step, reviewed the results, and
-checked the numbers in the note against my own runs.
+See `AI_USE.md`.
