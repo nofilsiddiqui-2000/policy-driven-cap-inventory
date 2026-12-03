@@ -46,10 +46,9 @@ a folder without spaces the default command works too. The service itself starts
 
 I ran the command as WSL's root user (`wsl -d Ubuntu -u root`) rather than through `sudo`; it
 is the same command with the same effect. `partition.sh`, `majority_driver.py` and
-`run_experiment.py` were used unchanged (R7). I kept five P-MIX runs (`results/` and four
-practice runs, not submitted). The counts in Tables 1, 2 and 4 were the same every time; only
-the timings and the primary's values in Table 3 changed. `results/` was made with the code as
-submitted.
+`run_experiment.py` were used unchanged (R7). I ran P-MIX three times with the code as
+submitted (`results/` and two practice runs, not submitted). The counts in Tables 1, 2 and 4 were
+the same every time; only the timings and the primary's values in Table 3 changed.
 
 The extra runs use the same command with another `--policy` and `--out`, for example
 `--policy tests/policies/all-ap.json --out extra-runs/all-ap`.
@@ -57,30 +56,28 @@ The extra runs use the same command with another `--policy` and `--out`, for exa
 ## Changing the behaviour
 
 Edit the policy file and restart the service; no code changes. Each of the four operations of R2
-must appear exactly once with `mode: cp` or `mode: ap`, and `detection` must give the three
-timeouts in milliseconds. Otherwise the service prints one line saying what is wrong and exits
-with code 2 before it listens. Exactly `cp` or `ap` is accepted (`AP` is refused), and a key
-written twice is refused (plain YAML would silently keep the last one). JSON works too.
+must appear with `mode: cp` or `mode: ap`, and `detection` must give the three timeouts in
+milliseconds. Otherwise the service prints one line saying what is wrong and exits with code 2
+before it listens. JSON works too.
 
 ## How it works
 
 | Requirement | Where | What it does |
 |---|---|---|
 | R2 writes | `WRITES`, `apply_write` | one atomic `find_one_and_update` per write: filter = item + `op_id` not in `ops` + condition; update = fields, `version +1`, push `op_id` (last 1,000). `reserve` is exactly the update of `majority_driver.py`. Nothing matched: 404 (no item), 200 `duplicate` (`op_id` already applied), or 409 (condition) |
-| R3 policy | `load_policy` | strict validation; `detection` sets `heartbeatFrequencyMS`, `serverSelectionTimeoutMS` (also connect timeout and `wtimeout`) and `socketTimeoutMS`; warns if `server_selection_ms + socket_timeout_ms` is not below the client's 3 s |
+| R3 policy | `load_policy` | checks that every operation is there with `cp` or `ap`, no unknown operation, and three positive timeouts; `detection` sets `heartbeatFrequencyMS`, `serverSelectionTimeoutMS` (also connect timeout and `wtimeout`) and `socketTimeoutMS` |
 | R4 CP | `write`, `refuse` | majority writes and majority reads from the primary; if the primary is out of reach: `503` with `Retry-After: 5` |
-| R5 AP reads | `view_stock` | primary believed reachable: majority read from the primary (as CP). Otherwise read concern `local` from any reachable member, labelled `consistency: "possibly stale"`, with `version`, `primary_unreachable_since` and `pending_ops` |
-| R5 AP writes | `enqueue` | `INSERT OR IGNORE` into the SQLite outbox (`synchronous=FULL`, committed **before** the `202` is sent), answer `202` with the `op_id` |
-| R5/R6 replay | `replay_once` | every 0.2 s while a primary is known, oldest row first, through `apply_write`: applied/duplicate → delete row; 409/404 → write `shop.compensations` (`_id = op_id`, majority write concern), delete row; "not primary"/timeout → stop and retry later, **no** compensation |
-| R6 stats | `stats` | `requests` per `operation/mode` and outcome (`200`, `202`, `503`, `4xx`), `replay` per operation (`applied`, `compensated`), `outbox_pending`, plus extra fields |
-| T4 Q1 | `op_status` | extra endpoint `GET /ops/<op_id>`: `pending` (in the outbox), `applied`, or `cancelled` (with the reason from `shop.compensations`), so a client that got `202` can learn the outcome |
+| R5 AP reads | `view_stock` | first tries a majority read from the primary (as CP); if it times out, reads from any reachable member (read concern `local`) and labels it `consistency: "possibly stale"`, with `version` and `pending_ops` |
+| R5 AP writes | `enqueue` | `INSERT OR IGNORE` into the SQLite outbox (`synchronous=FULL`, saved **before** the `202` is sent), answer `202` with the `op_id` |
+| R5/R6 replay | `replay_once` | every 1 s, oldest row first, through `apply_write`: applied/duplicate → delete row; 409/404 → write `shop.compensations` (`_id = op_id`, majority write concern), delete row; primary not reachable → stop and try again later, **no** compensation |
+| R6 stats | `stats` | `requests` per `operation/mode` and outcome (`200`, `202`, `503`, `4xx`), `replay` per operation (`applied`, `compensated`), `outbox_pending` |
 
 ## Tests
 
 With the replica set up (no partition needed):
 
 ```bash
-python3 tests/test_t2_policy.py        # 8 invalid policies refused; /policy and /stats for 3 valid ones
+python3 tests/test_t2_policy.py        # 6 invalid policies refused; /policy and /stats for 3 valid ones
 python3 inventory_service.py --policy policy-pmix.yaml --outbox /tmp/outbox.db &
 python3 tests/test_t1.py               # R1/R2: each operation, duplicate op_id, 409, 404, 400, 120 concurrent reserves on 100
 ```
@@ -102,8 +99,8 @@ mode switches by configuration only (T2).
 `inventory_service.py` adapts parts of `labs/cap-partition/service/capService.py`: the driver
 timeouts, the `cp`/`ap` collection handles, `apply_op` (generalised to `apply_write`), the SQLite
 outbox with `INSERT OR IGNORE`, and the replay thread `flush_outbox`. This is marked at the top
-of the file. The policy layer, CP refusals with `Retry-After`, staleness fields, compensation
-records, `/policy`, `/stats` and `/ops` are new.
+of the file. The policy file, CP refusals with `Retry-After`, compensation records, `/policy`
+and `/stats` are new.
 
 ## Use of AI tools
 

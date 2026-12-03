@@ -74,11 +74,11 @@ for _ in range(150):
     if requests.get(URL + "/stats", timeout=3).json()["outbox_pending"] == 0:
         break
     time.sleep(0.2)
-r_rel = requests.get(f"{URL}/ops/{rel}", timeout=3).json()
-r_rst = requests.get(f"{URL}/ops/{rst}", timeout=3).json()
-check("replayed release is cancelled", r_rel["status"] == "cancelled", f"reason: {r_rel.get('reason')}")
-check("replayed restock is applied", r_rst["status"] == "applied")
+comp = db.compensations.find_one({"_id": rel})
 doc = db.items.find_one({"_id": ITEM})
+check("replayed release is compensated", comp is not None and rel not in doc["ops"],
+      f"reason: {comp['reason'] if comp else 'no record'}")
+check("replayed restock is applied", rst in doc["ops"] and db.compensations.find_one({"_id": rst}) is None)
 say(f"primary after replay: available={doc['available']} sold={doc['sold']} version={doc['version']}")
 svc.terminate()
 svc.wait()

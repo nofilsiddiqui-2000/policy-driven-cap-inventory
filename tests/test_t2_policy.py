@@ -6,6 +6,7 @@ clear message; a valid one is served at GET /policy; GET /stats has the R6 shape
 import os, subprocess, sys, tempfile, time, uuid
 import requests
 import yaml
+from pymongo import MongoClient
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SVC = os.path.join(HERE, "..", "inventory_service.py")
@@ -38,6 +39,10 @@ for name in sorted(f for f in os.listdir(POL) if f.startswith("bad-")):
     check(f"refuses {name}", p.returncode == 2 and "invalid policy" in msg, f"-> {msg}")
 
 # 2. valid policies: GET /policy returns what the file says; /stats has the R6 names
+items = MongoClient("mongodb://10.9.0.2:27017,10.9.0.2:27018,10.9.0.1:27019/?replicaSet=rs0")["shop"]["items"]
+items.delete_many({})
+items.insert_one({"_id": "bike-007", "name": "Soothe Electric bike", "available": 100, "sold": 0,
+                  "version": 0, "ops": []})
 for name in ("../../policy-pmix.yaml", "reserve-cp.yaml", "all-ap.json"):
     path = os.path.normpath(os.path.join(POL, name))
     p = start(path)

@@ -1,127 +1,105 @@
-2026-11-29T05:20:26.914Z policy /mnt/d/Concordia/Fall 2026/COEN 6313 POC/Assignments/Assignment_2/submission/tests/policies/all-ap.json: {"detection": {"heartbeat_ms": 1000, "server_selection_ms": 1000, "socket_timeout_ms": 1500}, "operations": {"view_stock": {"mode": "ap"}, "reserve": {"mode": "ap"}, "release": {"mode": "ap"}, "restock": {"mode": "ap"}}}
-2026-11-29T05:20:26.915Z outbox /mnt/d/Concordia/Fall 2026/COEN 6313 POC/Assignments/Assignment_2/submission/extra-runs/all-ap/outbox.db: 0 pending write(s) from before
-2026-11-29T05:20:27.883Z driver: primary reachable
-2026-11-29T05:20:27.918Z primary reachable at start-up
-2026-11-29T05:20:27.920Z listening on http://127.0.0.1:5000
+2026-12-03T02:02:16.978Z policy /mnt/d/Concordia/Fall 2026/COEN 6313 POC/Assignments/Assignment_2/submission/tests/policies/all-ap.json: {"detection": {"heartbeat_ms": 1000, "server_selection_ms": 1000, "socket_timeout_ms": 1500}, "operations": {"view_stock": {"mode": "ap"}, "reserve": {"mode": "ap"}, "release": {"mode": "ap"}, "restock": {"mode": "ap"}}}
  * Serving Flask app 'inventory_service'
  * Debug mode: off
 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on http://127.0.0.1:5000
 [33mPress CTRL+C to quit[0m
-127.0.0.1 - - [29/Nov/2026 00:20:28] "GET /policy HTTP/1.1" 200 -
-2026-11-29T05:20:30.886Z driver: primary no longer reachable
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:31] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "GET /items/bike-007 HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "GET /items/bike-007 HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:32] "GET /items/bike-007 HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:33] "GET /items/bike-007 HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:34] "GET /items/bike-007 HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:37] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:37] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:38] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:38] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:38] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:38] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:38] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:39] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:39] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:39] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:39] "GET /stats HTTP/1.1" 200 -
-127.0.0.1 - - [29/Nov/2026 00:20:39] "GET /stats HTTP/1.1" 200 -
-2026-11-29T05:20:39.892Z driver: primary reachable
-2026-11-29T05:20:39.993Z replay: reserve bike-007 qty=1 op_id=reserve-10329b36 -> applied
-2026-11-29T05:20:40.013Z replay: reserve bike-007 qty=1 op_id=reserve-af7b6af0 -> applied
-2026-11-29T05:20:40.032Z replay: reserve bike-007 qty=1 op_id=reserve-bd86afd7 -> applied
-2026-11-29T05:20:40.049Z replay: reserve bike-007 qty=1 op_id=reserve-68290581 -> applied
-2026-11-29T05:20:40.066Z replay: reserve bike-007 qty=1 op_id=reserve-00d083e5 -> applied
-2026-11-29T05:20:40.085Z replay: reserve bike-007 qty=1 op_id=reserve-0fff7ec3 -> applied
-127.0.0.1 - - [29/Nov/2026 00:20:40] "GET /stats HTTP/1.1" 200 -
-2026-11-29T05:20:40.103Z replay: reserve bike-007 qty=1 op_id=reserve-5726d73c -> applied
-2026-11-29T05:20:40.120Z replay: reserve bike-007 qty=1 op_id=reserve-53c46edc -> applied
-2026-11-29T05:20:40.140Z replay: reserve bike-007 qty=1 op_id=reserve-c00ad8ae -> applied
-2026-11-29T05:20:40.162Z replay: reserve bike-007 qty=1 op_id=reserve-1548722f -> applied
-2026-11-29T05:20:40.182Z replay: release bike-007 qty=1 op_id=release-7c1ceadd -> applied
-2026-11-29T05:20:40.198Z replay: reserve bike-007 qty=1 op_id=reserve-ed94d1b4 -> applied
-2026-11-29T05:20:40.215Z replay: reserve bike-007 qty=1 op_id=reserve-1204be6a -> applied
-2026-11-29T05:20:40.232Z replay: reserve bike-007 qty=1 op_id=reserve-58083e9e -> applied
-2026-11-29T05:20:40.250Z replay: reserve bike-007 qty=1 op_id=reserve-37b88f6f -> applied
-2026-11-29T05:20:40.265Z replay: reserve bike-007 qty=1 op_id=reserve-793dfa98 -> applied
-2026-11-29T05:20:40.284Z replay: reserve bike-007 qty=1 op_id=reserve-6265ff7b -> applied
-2026-11-29T05:20:40.301Z replay: reserve bike-007 qty=1 op_id=reserve-b6e56fdd -> applied
-127.0.0.1 - - [29/Nov/2026 00:20:40] "GET /stats HTTP/1.1" 200 -
-2026-11-29T05:20:40.318Z replay: reserve bike-007 qty=1 op_id=reserve-76350d62 -> applied
-2026-11-29T05:20:40.335Z replay: reserve bike-007 qty=1 op_id=reserve-aa9a3f09 -> applied
-2026-11-29T05:20:40.352Z replay: reserve bike-007 qty=1 op_id=reserve-3ff2c329 -> applied
-2026-11-29T05:20:40.368Z replay: reserve bike-007 qty=1 op_id=reserve-69beb4d4 -> applied
-2026-11-29T05:20:40.385Z replay: reserve bike-007 qty=1 op_id=reserve-a93130ea -> applied
-2026-11-29T05:20:40.403Z replay: reserve bike-007 qty=1 op_id=reserve-4f171994 -> applied
-2026-11-29T05:20:40.420Z replay: reserve bike-007 qty=1 op_id=reserve-7bcaff68 -> applied
-2026-11-29T05:20:40.436Z replay: release bike-007 qty=1 op_id=release-b84c615a -> applied
-2026-11-29T05:20:40.453Z replay: release bike-007 qty=1 op_id=release-afb633e9 -> applied
-2026-11-29T05:20:40.469Z replay: restock bike-007 qty=1 op_id=restock-a609ad05 -> applied
-2026-11-29T05:20:40.487Z replay: reserve bike-007 qty=1 op_id=reserve-502ee053 -> applied
-2026-11-29T05:20:40.503Z replay: reserve bike-007 qty=1 op_id=reserve-a9714c94 -> applied
-127.0.0.1 - - [29/Nov/2026 00:20:40] "GET /stats HTTP/1.1" 200 -
-2026-11-29T05:20:40.520Z replay: restock bike-007 qty=1 op_id=restock-1147b803 -> applied
-2026-11-29T05:20:40.537Z replay: reserve bike-007 qty=1 op_id=reserve-315b7d2b -> applied
-2026-11-29T05:20:40.554Z replay: reserve bike-007 qty=1 op_id=reserve-805cc6cd -> applied
-2026-11-29T05:20:40.572Z replay: reserve bike-007 qty=1 op_id=reserve-c967bcdb -> applied
-2026-11-29T05:20:40.588Z replay: reserve bike-007 qty=1 op_id=reserve-e4c153b1 -> applied
-2026-11-29T05:20:40.606Z replay: reserve bike-007 qty=1 op_id=reserve-0d3cac76 -> applied
-2026-11-29T05:20:40.624Z replay: reserve bike-007 qty=1 op_id=reserve-2e069b21 -> applied
-2026-11-29T05:20:40.643Z replay: reserve bike-007 qty=1 op_id=reserve-69cb35b9 -> applied
-2026-11-29T05:20:40.662Z replay: reserve bike-007 qty=1 op_id=reserve-70e9068e -> applied
-2026-11-29T05:20:40.680Z replay: reserve bike-007 qty=1 op_id=reserve-8bae4f0c -> applied
-127.0.0.1 - - [29/Nov/2026 00:20:40] "GET /stats HTTP/1.1" 200 -
-2026-11-29T05:20:40.730Z replay: reserve bike-007 qty=1 op_id=reserve-a5cecd19 -> compensated (available < qty)
-2026-11-29T05:20:40.752Z replay: restock bike-007 qty=1 op_id=restock-0451cd4b -> applied
-2026-11-29T05:20:40.769Z replay: reserve bike-007 qty=1 op_id=reserve-4343b482 -> applied
-2026-11-29T05:20:40.788Z replay: reserve bike-007 qty=1 op_id=reserve-1fad178a -> compensated (available < qty)
-2026-11-29T05:20:40.807Z replay: reserve bike-007 qty=1 op_id=reserve-a72b5d41 -> compensated (available < qty)
-2026-11-29T05:20:40.825Z replay: reserve bike-007 qty=1 op_id=reserve-b6818de6 -> compensated (available < qty)
-127.0.0.1 - - [29/Nov/2026 00:20:40] "GET /stats HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 21:02:17] "GET /policy HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/restock HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/release HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:21] "[35m[1mPOST /items/bike-007/reserve HTTP/1.1[0m" 202 -
+127.0.0.1 - - [02/Dec/2026 21:02:22] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 21:02:23] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 21:02:25] "GET /items/bike-007 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 21:02:26] "GET /items/bike-007 HTTP/1.1" 200 -
+2026-12-03T02:02:28.002Z replay: restock bike-007 qty=1 op_id=restock-2f3a5064 -> applied
+2026-12-03T02:02:28.022Z replay: reserve bike-007 qty=1 op_id=reserve-a76679d5 -> applied
+2026-12-03T02:02:28.041Z replay: reserve bike-007 qty=1 op_id=reserve-3c51f94a -> applied
+2026-12-03T02:02:28.060Z replay: reserve bike-007 qty=1 op_id=reserve-c4c10408 -> applied
+2026-12-03T02:02:28.079Z replay: reserve bike-007 qty=1 op_id=reserve-0c8743ef -> applied
+2026-12-03T02:02:28.098Z replay: reserve bike-007 qty=1 op_id=reserve-34f191b1 -> applied
+2026-12-03T02:02:28.117Z replay: reserve bike-007 qty=1 op_id=reserve-d54b78f5 -> applied
+2026-12-03T02:02:28.138Z replay: restock bike-007 qty=1 op_id=restock-c7bfc076 -> applied
+2026-12-03T02:02:28.158Z replay: release bike-007 qty=1 op_id=release-f73f47e8 -> applied
+2026-12-03T02:02:28.177Z replay: reserve bike-007 qty=1 op_id=reserve-c9a3112d -> applied
+2026-12-03T02:02:28.195Z replay: reserve bike-007 qty=1 op_id=reserve-a0502f9f -> applied
+2026-12-03T02:02:28.215Z replay: reserve bike-007 qty=1 op_id=reserve-ac0e14ff -> applied
+2026-12-03T02:02:28.235Z replay: reserve bike-007 qty=1 op_id=reserve-190aa08d -> applied
+2026-12-03T02:02:28.255Z replay: reserve bike-007 qty=1 op_id=reserve-aa7f7d04 -> applied
+2026-12-03T02:02:28.275Z replay: reserve bike-007 qty=1 op_id=reserve-190c3215 -> applied
+2026-12-03T02:02:28.295Z replay: reserve bike-007 qty=1 op_id=reserve-6270d108 -> applied
+2026-12-03T02:02:28.316Z replay: reserve bike-007 qty=1 op_id=reserve-9d724719 -> applied
+2026-12-03T02:02:28.335Z replay: reserve bike-007 qty=1 op_id=reserve-7c566042 -> applied
+2026-12-03T02:02:28.356Z replay: reserve bike-007 qty=1 op_id=reserve-62ea5a22 -> applied
+2026-12-03T02:02:28.375Z replay: reserve bike-007 qty=1 op_id=reserve-c0b17aca -> applied
+2026-12-03T02:02:28.396Z replay: reserve bike-007 qty=1 op_id=reserve-32ce0069 -> applied
+2026-12-03T02:02:28.415Z replay: reserve bike-007 qty=1 op_id=reserve-bf3d233e -> applied
+2026-12-03T02:02:28.435Z replay: reserve bike-007 qty=1 op_id=reserve-129b6384 -> applied
+2026-12-03T02:02:28.455Z replay: reserve bike-007 qty=1 op_id=reserve-a5a241c7 -> applied
+2026-12-03T02:02:28.475Z replay: reserve bike-007 qty=1 op_id=reserve-673ad37c -> applied
+2026-12-03T02:02:28.495Z replay: reserve bike-007 qty=1 op_id=reserve-a1214c63 -> applied
+2026-12-03T02:02:28.514Z replay: reserve bike-007 qty=1 op_id=reserve-b21a9de9 -> applied
+2026-12-03T02:02:28.535Z replay: reserve bike-007 qty=1 op_id=reserve-1e0a188a -> applied
+2026-12-03T02:02:28.554Z replay: reserve bike-007 qty=1 op_id=reserve-52e308b8 -> applied
+2026-12-03T02:02:28.573Z replay: reserve bike-007 qty=1 op_id=reserve-a5b9eb6c -> applied
+2026-12-03T02:02:28.592Z replay: reserve bike-007 qty=1 op_id=reserve-05a5d4d7 -> applied
+2026-12-03T02:02:28.610Z replay: reserve bike-007 qty=1 op_id=reserve-8a6a482a -> applied
+2026-12-03T02:02:28.632Z replay: reserve bike-007 qty=1 op_id=reserve-8b293fde -> applied
+2026-12-03T02:02:28.651Z replay: reserve bike-007 qty=1 op_id=reserve-72f177a8 -> applied
+2026-12-03T02:02:28.670Z replay: release bike-007 qty=1 op_id=release-75ee36fc -> applied
+2026-12-03T02:02:28.689Z replay: reserve bike-007 qty=1 op_id=reserve-7a469947 -> applied
+2026-12-03T02:02:28.707Z replay: reserve bike-007 qty=1 op_id=reserve-0c01a588 -> applied
+2026-12-03T02:02:28.726Z replay: restock bike-007 qty=1 op_id=restock-79eaab1a -> applied
+2026-12-03T02:02:28.746Z replay: release bike-007 qty=1 op_id=release-ba949811 -> applied
+2026-12-03T02:02:28.768Z replay: reserve bike-007 qty=1 op_id=reserve-e26c65c2 -> applied
+2026-12-03T02:02:28.786Z replay: reserve bike-007 qty=1 op_id=reserve-8e0ea839 -> applied
+2026-12-03T02:02:28.807Z replay: reserve bike-007 qty=1 op_id=reserve-91b1c401 -> applied
+2026-12-03T02:02:28.854Z replay: reserve bike-007 qty=1 op_id=reserve-aadcf010 -> compensated
+2026-12-03T02:02:28.876Z replay: reserve bike-007 qty=1 op_id=reserve-e3ce1a10 -> compensated
+2026-12-03T02:02:28.896Z replay: reserve bike-007 qty=1 op_id=reserve-9b71fda1 -> compensated
+2026-12-03T02:02:28.919Z replay: reserve bike-007 qty=1 op_id=reserve-3ef06bc9 -> compensated
+127.0.0.1 - - [02/Dec/2026 21:02:29] "GET /stats HTTP/1.1" 200 -

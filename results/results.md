@@ -6,10 +6,10 @@ Policy: `policy-pmix.yaml`
 
 | Operation | Mode | Sent | Answered `200` | Answered `202` | Refused `503` | Other answers | Slowest answer (ms) | Pending, later applied | Broken promises |
 |---|---|---|---|---|---|---|---|---|---|
-| `view_stock` | `ap` | 5 | 5 | 0 | 0 | 0 | 1412 | n/a | n/a |
-| `reserve` | `ap` | 40 | 0 | 40 | 0 | 0 | 1893 | 30 | 10 |
-| `release` | `cp` | 3 | 0 | 0 | 3 | 0 | 1238 | n/a | n/a |
-| `restock` | `cp` | 3 | 0 | 0 | 3 | 0 | 1235 | n/a | n/a |
+| `view_stock` | `ap` | 5 | 5 | 0 | 0 | 0 | 1492 | n/a | n/a |
+| `reserve` | `ap` | 40 | 0 | 40 | 0 | 0 | 1931 | 30 | 10 |
+| `release` | `cp` | 3 | 0 | 0 | 3 | 0 | 1831 | n/a | n/a |
+| `restock` | `cp` | 3 | 0 | 0 | 3 | 0 | 1825 | n/a | n/a |
 
 **Table 2. Reservations on the majority side**
 
@@ -21,11 +21,11 @@ Policy: `policy-pmix.yaml`
 
 | View | Time (s after `on`) | `available` your service reported | `version` your service reported | `available` on the primary | `version` on the primary |
 |---|---|---|---|---|---|
-| 1 | 2.5 | 100 | 0 | 95 | 5 |
+| 1 | 2.5 | 100 | 0 | 96 | 4 |
 | 2 | 3.9 | 100 | 0 | 70 | 30 |
-| 3 | 4.5 | 100 | 0 | 59 | 41 |
-| 4 | 5.5 | 100 | 0 | 41 | 59 |
-| 5 | 6.5 | 100 | 0 | 30 | 70 |
+| 3 | 5.3 | 100 | 0 | 47 | 53 |
+| 4 | 6.3 | 100 | 0 | 30 | 70 |
+| 5 | 7.8 | 100 | 0 | 30 | 70 |
 
 **Table 4. Final state, read from the primary after healing**
 
@@ -36,7 +36,7 @@ Policy: `policy-pmix.yaml`
 | `version` | 100 |
 | documents in `shop.compensations` | 10 |
 | oversold units | 0 |
-| time to reconcile (s, from `off` until the outbox is empty) | 2.7 |
+| time to reconcile (s, from `off` until the outbox is empty) | 1.9 |
 
 Checks:
 
@@ -48,9 +48,6 @@ Checks:
 ```json
 {
   "outbox_pending": 0,
-  "outbox_pending_by_operation": {},
-  "primary_reachable": true,
-  "primary_unreachable_since": null,
   "replay": {
     "release": {
       "applied": 0,

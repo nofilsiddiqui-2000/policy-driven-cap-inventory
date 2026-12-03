@@ -6,10 +6,10 @@ Policy: `tests/policies/reserve-cp.yaml`
 
 | Operation | Mode | Sent | Answered `200` | Answered `202` | Refused `503` | Other answers | Slowest answer (ms) | Pending, later applied | Broken promises |
 |---|---|---|---|---|---|---|---|---|---|
-| `view_stock` | `ap` | 5 | 5 | 0 | 0 | 0 | 1266 | n/a | n/a |
-| `reserve` | `cp` | 40 | 0 | 0 | 40 | 0 | 1287 | n/a | n/a |
-| `release` | `cp` | 3 | 0 | 0 | 3 | 0 | 1242 | n/a | n/a |
-| `restock` | `cp` | 3 | 0 | 0 | 3 | 0 | 1240 | n/a | n/a |
+| `view_stock` | `ap` | 5 | 5 | 0 | 0 | 0 | 1502 | n/a | n/a |
+| `reserve` | `cp` | 40 | 0 | 0 | 40 | 0 | 1354 | n/a | n/a |
+| `release` | `cp` | 3 | 0 | 0 | 3 | 0 | 1314 | n/a | n/a |
+| `restock` | `cp` | 3 | 0 | 0 | 3 | 0 | 1305 | n/a | n/a |
 
 **Table 2. Reservations on the majority side**
 
@@ -21,11 +21,11 @@ Policy: `tests/policies/reserve-cp.yaml`
 
 | View | Time (s after `on`) | `available` your service reported | `version` your service reported | `available` on the primary | `version` on the primary |
 |---|---|---|---|---|---|
-| 1 | 2.5 | 100 | 0 | 95 | 5 |
+| 1 | 2.5 | 100 | 0 | 96 | 4 |
 | 2 | 3.8 | 100 | 0 | 72 | 28 |
-| 3 | 4.5 | 100 | 0 | 59 | 41 |
-| 4 | 5.5 | 100 | 0 | 41 | 59 |
-| 5 | 6.5 | 100 | 0 | 30 | 70 |
+| 3 | 5.3 | 100 | 0 | 46 | 54 |
+| 4 | 6.8 | 100 | 0 | 30 | 70 |
+| 5 | 8.3 | 100 | 0 | 30 | 70 |
 
 **Table 4. Final state, read from the primary after healing**
 
@@ -48,9 +48,6 @@ Checks:
 ```json
 {
   "outbox_pending": 0,
-  "outbox_pending_by_operation": {},
-  "primary_reachable": false,
-  "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
   "replay": {
     "release": {
       "applied": 0,

@@ -1,32 +1,30 @@
-[  0.1s] seeded bike-007 (available 100); outbox /tmp/crash-0b_mhkt9/outbox.db
+[  0.1s] seeded bike-007 (available 100); outbox /tmp/crash-jsyxnpn2/outbox.db
 [  0.1s] --- part A: crash while partitioned
-[  1.5s] service started (pid 16523)
-[  1.5s] partition on
-[ 25.8s] PASS  15 reserves during the partition answered 202  [202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202]
-[ 25.8s] PASS  GET /ops/<op_id> during the partition says pending  pending
-[ 25.8s] service killed with SIGKILL (exit -9)
-[ 25.8s] PASS  after the crash the outbox on disk holds the 15 op_ids  15 rows
-[ 28.1s] service started (pid 16561)
-[ 32.0s] PASS  restarted, still partitioned: 3 client retries with the same op_ids answered 202, outbox still 15 rows  [202, 202, 202], 15 rows
-[ 32.2s] partition off
-[ 33.4s] PASS  after healing the outbox drains  1.2 s
-[ 33.4s] PASS  primary: available 85, sold 15, version 15, each op_id in ops exactly once, 0 compensations  available=85 sold=15 version=15 each once=True compensations=0
-[ 33.4s] /stats of the restarted service: replay={"applied": 15, "compensated": 0}
-[ 33.4s] PASS  GET /ops/<op_id> reports each of the 15 as applied  {'applied'}
-[ 33.4s] --- part B: crash after the write reached the primary, before its outbox row was deleted
-[ 34.6s] service started (pid 16621)
-[ 34.7s] partition on
-[ 38.1s] PASS  1 reserve during the partition answered 202  
-[ 38.2s] partition off
-[ 41.2s] applied crash-B-8fe38e on the primary by hand; its outbox row is still there: True
-[ 42.4s] service started (pid 16655)
-[ 42.7s] PASS  replay treats it as a duplicate: available 84, sold 16, version 16, op_id once  available=84 sold=16 version=16 count=1
-[ 42.7s] --- part C: GET /ops/<op_id> for a write that is applied and one that is compensated
-[ 43.9s] service started (pid 16677)
-[ 43.9s] partition on
-[ 48.9s] PASS  2 reserves on 1 unit during the partition answered 202  
-[ 49.0s] partition off
-[ 52.1s] PASS  first is applied, second is cancelled with its reason  available < qty at replay
-[ 52.1s] service log: /tmp/crash-0b_mhkt9/service.log
+[  0.5s] service started (pid 1883)
+[  0.5s] partition on
+[ 24.8s] PASS  15 reserves during the partition answered 202  [202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202]
+[ 24.8s] service killed with SIGKILL (exit -9)
+[ 24.8s] PASS  after the crash the outbox on disk holds the 15 op_ids  15 rows
+[ 25.2s] service started (pid 1924)
+[ 29.0s] PASS  restarted, still partitioned: 3 client retries with the same op_ids answered 202, outbox still 15 rows  [202, 202, 202], 15 rows
+[ 29.1s] partition off
+[ 30.4s] PASS  after healing the outbox drains  1.2 s
+[ 30.4s] PASS  primary: available 85, sold 15, version 15, each op_id in ops exactly once, 0 compensations  available=85 sold=15 version=15 each once=True compensations=0
+[ 30.4s] /stats of the restarted service: replay={"applied": 15, "compensated": 0}
+[ 30.4s] --- part B: crash after the write reached the primary, before its outbox row was deleted
+[ 30.8s] service started (pid 1966)
+[ 30.8s] partition on
+[ 34.2s] PASS  1 reserve during the partition answered 202  
+[ 34.3s] partition off
+[ 37.3s] applied crash-B-7f7dd6 on the primary by hand; its outbox row is still there: True
+[ 37.7s] service started (pid 1991)
+[ 38.5s] PASS  replay treats it as a duplicate: available 84, sold 16, version 16, op_id once  available=84 sold=16 version=16 count=1
+[ 38.5s] --- part C: two reservations on the last unit: one is applied, one is compensated
+[ 38.7s] service started (pid 2013)
+[ 38.8s] partition on
+[ 43.7s] PASS  2 reserves on 1 unit during the partition answered 202  
+[ 43.8s] partition off
+[ 45.5s] PASS  first is applied (its op_id is in ops), second is in shop.compensations with its reason  available < qty at replay
+[ 45.5s] service log: /tmp/crash-jsyxnpn2/service.log
 
 all passed

@@ -6,10 +6,10 @@ Policy: `tests/policies/all-ap.json`
 
 | Operation | Mode | Sent | Answered `200` | Answered `202` | Refused `503` | Other answers | Slowest answer (ms) | Pending, later applied | Broken promises |
 |---|---|---|---|---|---|---|---|---|---|
-| `view_stock` | `ap` | 5 | 5 | 0 | 0 | 0 | 1443 | n/a | n/a |
-| `reserve` | `ap` | 40 | 0 | 40 | 0 | 0 | 1909 | 36 | 4 |
-| `release` | `ap` | 3 | 0 | 3 | 0 | 0 | 1612 | 3 | 0 |
-| `restock` | `ap` | 3 | 0 | 3 | 0 | 0 | 1830 | 3 | 0 |
+| `view_stock` | `ap` | 5 | 5 | 0 | 0 | 0 | 1506 | n/a | n/a |
+| `reserve` | `ap` | 40 | 0 | 40 | 0 | 0 | 2000 | 36 | 4 |
+| `release` | `ap` | 3 | 0 | 3 | 0 | 0 | 1947 | 3 | 0 |
+| `restock` | `ap` | 3 | 0 | 3 | 0 | 0 | 1943 | 3 | 0 |
 
 **Table 2. Reservations on the majority side**
 
@@ -21,11 +21,11 @@ Policy: `tests/policies/all-ap.json`
 
 | View | Time (s after `on`) | `available` your service reported | `version` your service reported | `available` on the primary | `version` on the primary |
 |---|---|---|---|---|---|
-| 1 | 2.5 | 100 | 0 | 95 | 5 |
-| 2 | 3.9 | 100 | 0 | 69 | 31 |
-| 3 | 4.5 | 100 | 0 | 59 | 41 |
-| 4 | 5.5 | 100 | 0 | 41 | 59 |
-| 5 | 6.5 | 100 | 0 | 30 | 70 |
+| 1 | 2.5 | 100 | 0 | 96 | 4 |
+| 2 | 4.0 | 100 | 0 | 69 | 31 |
+| 3 | 5.3 | 100 | 0 | 47 | 53 |
+| 4 | 6.8 | 100 | 0 | 30 | 70 |
+| 5 | 8.3 | 100 | 0 | 30 | 70 |
 
 **Table 4. Final state, read from the primary after healing**
 
@@ -36,7 +36,7 @@ Policy: `tests/policies/all-ap.json`
 | `version` | 112 |
 | documents in `shop.compensations` | 4 |
 | oversold units | 0 |
-| time to reconcile (s, from `off` until the outbox is empty) | 3.3 |
+| time to reconcile (s, from `off` until the outbox is empty) | 2.5 |
 
 Checks:
 
@@ -48,9 +48,6 @@ Checks:
 ```json
 {
   "outbox_pending": 0,
-  "outbox_pending_by_operation": {},
-  "primary_reachable": true,
-  "primary_unreachable_since": null,
   "replay": {
     "release": {
       "applied": 3,

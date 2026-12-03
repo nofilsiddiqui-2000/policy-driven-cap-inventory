@@ -100,8 +100,6 @@ time.sleep(2)
 ids = [f"crash-{i:02d}-{uuid.uuid4().hex[:6]}" for i in range(15)]
 codes = [reserve(i) for i in ids]
 check("15 reserves during the partition answered 202", codes == [202] * 15, f"{codes}")
-st = requests.get(f"{URL}/ops/{ids[0]}", timeout=3).json()["status"]
-check("GET /ops/<op_id> during the partition says pending", st == "pending", st)
 svc.send_signal(signal.SIGKILL)
 svc.wait()
 say(f"service killed with SIGKILL (exit {svc.returncode})")
@@ -126,8 +124,6 @@ check("primary: available 85, sold 15, version 15, each op_id in ops exactly onc
       f"each once={once} compensations={db.compensations.count_documents({})}")
 st = requests.get(URL + "/stats", timeout=3).json()
 say(f"/stats of the restarted service: replay={json.dumps(st['replay']['reserve'])}")
-looked = [requests.get(f"{URL}/ops/{i}", timeout=3).json()["status"] for i in ids]
-check("GET /ops/<op_id> reports each of the 15 as applied", looked == ["applied"] * 15, f"{set(looked)}")
 svc.terminate()
 svc.wait()
 
@@ -160,7 +156,7 @@ svc.terminate()
 svc.wait()
 
 # ------------------------------------------------------------------ part C
-say("--- part C: GET /ops/<op_id> for a write that is applied and one that is compensated")
+say("--- part C: two reservations on the last unit: one is applied, one is compensated")
 db.compensations.drop()
 items_w = db.get_collection("items", write_concern=WriteConcern(w=3, wtimeout=10000))
 items_w.update_one({"_id": ITEM}, {"$set": {"available": 1}})
@@ -171,9 +167,11 @@ c_ids = [f"crash-C{i}-{uuid.uuid4().hex[:6]}" for i in range(2)]
 check("2 reserves on 1 unit during the partition answered 202", [reserve(i) for i in c_ids] == [202, 202])
 partition("off")
 wait_drained()
-looked = [requests.get(f"{URL}/ops/{i}", timeout=3).json() for i in c_ids]
-check("first is applied, second is cancelled with its reason",
-      [x["status"] for x in looked] == ["applied", "cancelled"], f"{looked[1].get('reason')}")
+doc = db.items.find_one({"_id": ITEM})
+comp = db.compensations.find_one({"_id": c_ids[1]})
+check("first is applied (its op_id is in ops), second is in shop.compensations with its reason",
+      c_ids[0] in doc["ops"] and c_ids[1] not in doc["ops"] and comp is not None,
+      f"{comp['reason'] if comp else 'no record'}")
 svc.terminate()
 svc.wait()
 LOG.close()

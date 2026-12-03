@@ -1,10 +1,10 @@
 {
  "times": {
-  "start": 1795929641.5552664,
-  "on": 1795929643.101307,
-  "majority_start": 1795929645.102341,
-  "off": 1795929653.0257394,
-  "drained": 1795929653.0365868
+  "start": 1796263324.8873796,
+  "on": 1796263325.421953,
+  "majority_start": 1796263327.4230072,
+  "off": 1796263335.3980608,
+  "drained": 1796263335.408304
  },
  "policy": {
   "detection": {
@@ -30,1645 +30,1523 @@
  "minority": [
   {
    "kind": "reserve",
-   "t": 1795929645.1028368,
-   "ms": 1287.0,
+   "t": 1796263327.4234,
+   "ms": 1353.5,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-47de32e0",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.104128,
-   "ms": 1284.9,
+   "t": 1796263327.4246378,
+   "ms": 1352.8,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-56f057f4",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1056216,
-   "ms": 1275.3,
+   "t": 1796263327.4291909,
+   "ms": 1348.6,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-2cc5a742",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.108079,
-   "ms": 1273.4,
+   "t": 1796263327.4271111,
+   "ms": 1348.0,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-709b6e76",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1072915,
-   "ms": 1273.9,
+   "t": 1796263327.4311054,
+   "ms": 1347.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-607a169f",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.10982,
-   "ms": 1271.7,
+   "t": 1796263327.4306202,
+   "ms": 1347.5,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-56334a78",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1109395,
-   "ms": 1265.1,
+   "t": 1796263327.432797,
+   "ms": 1346.1,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-ffe8cccb",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1130702,
-   "ms": 1268.9,
+   "t": 1796263327.4345024,
+   "ms": 1349.6,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-a706eda0",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.114592,
-   "ms": 1281.0,
+   "t": 1796263327.4351962,
+   "ms": 1344.5,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-2bff19fc",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.115797,
-   "ms": 1267.6,
+   "t": 1796263327.4393647,
+   "ms": 1341.1,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-0442f597",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1163855,
-   "ms": 1265.9,
+   "t": 1796263327.4406404,
+   "ms": 1340.6,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-b1fd9d7d",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1176357,
-   "ms": 1265.0,
+   "t": 1796263327.4414527,
+   "ms": 1338.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-59a71139",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1188731,
-   "ms": 1264.7,
+   "t": 1796263327.4433324,
+   "ms": 1338.6,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-0f9e5c0d",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1192858,
-   "ms": 1264.6,
+   "t": 1796263327.4447665,
+   "ms": 1336.9,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-d3d55969",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1202314,
-   "ms": 1264.6,
+   "t": 1796263327.4460876,
+   "ms": 1336.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-6cb4b3e7",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1229272,
-   "ms": 1261.5,
+   "t": 1796263327.4467695,
+   "ms": 1335.3,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-b61f6aa2",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.12366,
-   "ms": 1262.1,
+   "t": 1796263327.4481978,
+   "ms": 1336.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-a84332e8",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.125772,
-   "ms": 1263.6,
+   "t": 1796263327.448997,
+   "ms": 1335.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-3ddd02f0",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1266599,
-   "ms": 1259.7,
+   "t": 1796263327.4495847,
+   "ms": 1335.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-a419ab95",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.127154,
-   "ms": 1258.3,
+   "t": 1796263327.4516206,
+   "ms": 1334.0,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-8fd9318a",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1278234,
-   "ms": 1251.9,
+   "t": 1796263327.454245,
+   "ms": 1332.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-a00cea0b",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.128729,
-   "ms": 1257.3,
+   "t": 1796263327.455598,
+   "ms": 1326.9,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-6b838dbb",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.130788,
-   "ms": 1255.9,
+   "t": 1796263327.4566076,
+   "ms": 1329.5,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-53ead247",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1328864,
-   "ms": 1253.7,
+   "t": 1796263327.4572418,
+   "ms": 1329.3,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-3e8c55bb",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1322114,
-   "ms": 1258.1,
+   "t": 1796263327.4576113,
+   "ms": 1331.0,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-1cacbb6e",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1334624,
-   "ms": 1253.9,
+   "t": 1796263327.4590948,
+   "ms": 1330.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-69796f53",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1347442,
-   "ms": 1252.8,
+   "t": 1796263327.4611666,
+   "ms": 1326.4,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-8e1d0af4",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1349533,
-   "ms": 1245.2,
+   "t": 1796263327.4633722,
+   "ms": 1319.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-931b62b7",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.135738,
-   "ms": 1255.6,
+   "t": 1796263327.4649177,
+   "ms": 1324.6,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-4dbc539f",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1376193,
-   "ms": 1250.6,
+   "t": 1796263327.4664044,
+   "ms": 1322.6,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-045a80e6",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1383636,
-   "ms": 1252.8,
+   "t": 1796263327.4655662,
+   "ms": 1325.3,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-8651187c",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.140974,
-   "ms": 1251.4,
+   "t": 1796263327.4672174,
+   "ms": 1325.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-1875a83b",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.141453,
-   "ms": 1250.2,
+   "t": 1796263327.467832,
+   "ms": 1320.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-53f24712",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1430318,
-   "ms": 1248.7,
+   "t": 1796263327.470235,
+   "ms": 1321.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-cf268553",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1440825,
-   "ms": 1248.8,
+   "t": 1796263327.472942,
+   "ms": 1318.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-694adde4",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1453035,
-   "ms": 1243.1,
+   "t": 1796263327.4739623,
+   "ms": 1318.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-8cc2f4a5",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.146163,
-   "ms": 1246.2,
+   "t": 1796263327.4752972,
+   "ms": 1308.2,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-4b7ff587",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1486876,
-   "ms": 1244.1,
+   "t": 1796263327.4766688,
+   "ms": 1314.3,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-a328a870",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1495597,
-   "ms": 1239.0,
+   "t": 1796263327.4782467,
+   "ms": 1314.8,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-792b7995",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "reserve",
-   "t": 1795929645.1509693,
-   "ms": 1242.9,
+   "t": 1796263327.4820068,
+   "ms": 1312.0,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); reserve is cp",
-    "op_id": "reserve-0a9dfc23",
-    "retry_after_s": 5,
+    "message": "primary unreachable; reserve is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "release",
-   "t": 1795929645.1526859,
-   "ms": 1241.9,
+   "t": 1796263327.4807467,
+   "ms": 1314.0,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); release is cp",
-    "op_id": "release-5a175bd2",
-    "retry_after_s": 5,
+    "message": "primary unreachable; release is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "release",
-   "t": 1795929645.1522548,
-   "ms": 1242.0,
+   "t": 1796263327.483156,
+   "ms": 1311.0,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); release is cp",
-    "op_id": "release-d14256b9",
-    "retry_after_s": 5,
+    "message": "primary unreachable; release is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "release",
-   "t": 1795929645.153375,
-   "ms": 1241.6,
+   "t": 1796263327.4845157,
+   "ms": 1308.8,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); release is cp",
-    "op_id": "release-5245ebae",
-    "retry_after_s": 5,
+    "message": "primary unreachable; release is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "restock",
-   "t": 1795929645.1553643,
-   "ms": 1239.9,
+   "t": 1796263327.486908,
+   "ms": 1296.8,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); restock is cp",
-    "op_id": "restock-2ef045ee",
-    "retry_after_s": 5,
+    "message": "primary unreachable; restock is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "restock",
-   "t": 1795929645.155663,
-   "ms": 1233.1,
+   "t": 1796263327.4881701,
+   "ms": 1305.4,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); restock is cp",
-    "op_id": "restock-85128869",
-    "retry_after_s": 5,
+    "message": "primary unreachable; restock is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "restock",
-   "t": 1795929645.1568255,
-   "ms": 1238.2,
+   "t": 1796263327.4887962,
+   "ms": 1289.7,
    "code": 503,
    "retry_after": "5",
    "body": {
-    "message": "primary unreachable (ServerSelectionTimeoutError); restock is cp",
-    "op_id": "restock-b458da96",
-    "retry_after_s": 5,
+    "message": "primary unreachable; restock is cp",
     "status": "unavailable"
    }
   },
   {
    "kind": "view_stock",
-   "t": 1795929645.6024508,
-   "ms": 1265.9,
+   "t": 1796263327.923172,
+   "ms": 1338.3,
    "code": 200,
    "retry_after": null,
    "body": {
     "available": 100,
     "consistency": "possibly stale",
     "item_id": "bike-007",
-    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
     "pending_ops": 0,
-    "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
     "sold": 0,
-    "source": "a reachable member (primary out of reach)",
-    "status": "ok",
     "version": 0
    }
   },
   {
    "kind": "view_stock",
-   "t": 1795929646.8684995,
-   "ms": 3.8,
+   "t": 1796263329.2616584,
+   "ms": 1500.9,
    "code": 200,
    "retry_after": null,
    "body": {
     "available": 100,
     "consistency": "possibly stale",
     "item_id": "bike-007",
-    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
     "pending_ops": 0,
-    "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
     "sold": 0,
-    "source": "a reachable member (primary out of reach)",
-    "status": "ok",
     "version": 0
    }
   },
   {
    "kind": "view_stock",
-   "t": 1795929647.602465,
-   "ms": 5.1,
+   "t": 1796263330.7627366,
+   "ms": 1501.7,
    "code": 200,
    "retry_after": null,
    "body": {
     "available": 100,
     "consistency": "possibly stale",
     "item_id": "bike-007",
-    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
     "pending_ops": 0,
-    "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
     "sold": 0,
-    "source": "a reachable member (primary out of reach)",
-    "status": "ok",
     "version": 0
    }
   },
   {
    "kind": "view_stock",
-   "t": 1795929648.6024644,
-   "ms": 5.1,
+   "t": 1796263332.2645507,
+   "ms": 1501.7,
    "code": 200,
    "retry_after": null,
    "body": {
     "available": 100,
     "consistency": "possibly stale",
     "item_id": "bike-007",
-    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
     "pending_ops": 0,
-    "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
     "sold": 0,
-    "source": "a reachable member (primary out of reach)",
-    "status": "ok",
     "version": 0
    }
   },
   {
    "kind": "view_stock",
-   "t": 1795929649.60258,
-   "ms": 4.8,
+   "t": 1796263333.7664456,
+   "ms": 1500.3,
    "code": 200,
    "retry_after": null,
    "body": {
     "available": 100,
     "consistency": "possibly stale",
     "item_id": "bike-007",
-    "note": "version is the number of writes this copy has seen; the primary may hold a higher version. pending_ops are writes accepted here and not yet included",
     "pending_ops": 0,
-    "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
     "sold": 0,
-    "source": "a reachable member (primary out of reach)",
-    "status": "ok",
     "version": 0
    }
   }
  ],
  "majority": {
-  "start": 1795929645.3157392,
+  "start": 1796263327.7036738,
   "reservations": [
    {
-    "op_id": "maj-000-f50a11",
+    "op_id": "maj-000-691569",
     "status": "confirmed",
-    "ms": 11.7
+    "ms": 19.4
    },
    {
-    "op_id": "maj-001-5cbf7e",
-    "status": "confirmed",
-    "ms": 3.8
-   },
-   {
-    "op_id": "maj-002-3397ad",
-    "status": "confirmed",
-    "ms": 4.2
-   },
-   {
-    "op_id": "maj-003-ba51bb",
-    "status": "confirmed",
-    "ms": 4.3
-   },
-   {
-    "op_id": "maj-004-b9a59f",
-    "status": "confirmed",
-    "ms": 4.4
-   },
-   {
-    "op_id": "maj-005-9340da",
+    "op_id": "maj-001-500868",
     "status": "confirmed",
     "ms": 5.6
    },
    {
-    "op_id": "maj-006-ac52b9",
+    "op_id": "maj-002-5bdcd5",
     "status": "confirmed",
-    "ms": 4.2
+    "ms": 5.6
    },
    {
-    "op_id": "maj-007-8736be",
+    "op_id": "maj-003-ff72eb",
     "status": "confirmed",
-    "ms": 4.5
+    "ms": 6.7
    },
    {
-    "op_id": "maj-008-a8843a",
-    "status": "confirmed",
-    "ms": 6.1
-   },
-   {
-    "op_id": "maj-009-6501d4",
-    "status": "confirmed",
-    "ms": 4.2
-   },
-   {
-    "op_id": "maj-010-423132",
-    "status": "confirmed",
-    "ms": 3.9
-   },
-   {
-    "op_id": "maj-011-e25ef4",
-    "status": "confirmed",
-    "ms": 5.7
-   },
-   {
-    "op_id": "maj-012-de53b8",
-    "status": "confirmed",
-    "ms": 4.5
-   },
-   {
-    "op_id": "maj-013-07a53f",
-    "status": "confirmed",
-    "ms": 4.4
-   },
-   {
-    "op_id": "maj-014-4917f8",
-    "status": "confirmed",
-    "ms": 4.1
-   },
-   {
-    "op_id": "maj-015-45d894",
-    "status": "confirmed",
-    "ms": 4.5
-   },
-   {
-    "op_id": "maj-016-ca1e46",
-    "status": "confirmed",
-    "ms": 6.8
-   },
-   {
-    "op_id": "maj-017-d5302f",
-    "status": "confirmed",
-    "ms": 4.1
-   },
-   {
-    "op_id": "maj-018-7fa4f1",
+    "op_id": "maj-004-40e620",
     "status": "confirmed",
     "ms": 6.2
    },
    {
-    "op_id": "maj-019-4c4aec",
+    "op_id": "maj-005-0914e9",
     "status": "confirmed",
-    "ms": 4.5
+    "ms": 6.2
    },
    {
-    "op_id": "maj-020-d1d488",
+    "op_id": "maj-006-3aa834",
     "status": "confirmed",
-    "ms": 5.2
+    "ms": 6.4
    },
    {
-    "op_id": "maj-021-3e3e31",
+    "op_id": "maj-007-165dd0",
     "status": "confirmed",
-    "ms": 4.5
+    "ms": 5.0
    },
    {
-    "op_id": "maj-022-8f4c09",
+    "op_id": "maj-008-8b4d7a",
+    "status": "confirmed",
+    "ms": 7.5
+   },
+   {
+    "op_id": "maj-009-d33021",
+    "status": "confirmed",
+    "ms": 8.1
+   },
+   {
+    "op_id": "maj-010-f90b94",
+    "status": "confirmed",
+    "ms": 4.7
+   },
+   {
+    "op_id": "maj-011-0cf90e",
+    "status": "confirmed",
+    "ms": 5.4
+   },
+   {
+    "op_id": "maj-012-e653f8",
+    "status": "confirmed",
+    "ms": 5.3
+   },
+   {
+    "op_id": "maj-013-a7c81e",
     "status": "confirmed",
     "ms": 5.7
    },
    {
-    "op_id": "maj-023-e023fb",
-    "status": "confirmed",
-    "ms": 4.3
-   },
-   {
-    "op_id": "maj-024-5b7213",
-    "status": "confirmed",
-    "ms": 8.7
-   },
-   {
-    "op_id": "maj-025-0dcefa",
-    "status": "confirmed",
-    "ms": 4.3
-   },
-   {
-    "op_id": "maj-026-eec8bf",
-    "status": "confirmed",
-    "ms": 5.2
-   },
-   {
-    "op_id": "maj-027-fdc1a6",
-    "status": "confirmed",
-    "ms": 4.3
-   },
-   {
-    "op_id": "maj-028-7691f1",
-    "status": "confirmed",
-    "ms": 4.2
-   },
-   {
-    "op_id": "maj-029-edb0f4",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-030-558970",
-    "status": "confirmed",
-    "ms": 5.5
-   },
-   {
-    "op_id": "maj-031-445d76",
-    "status": "confirmed",
-    "ms": 5.0
-   },
-   {
-    "op_id": "maj-032-8785ff",
-    "status": "confirmed",
-    "ms": 5.8
-   },
-   {
-    "op_id": "maj-033-71726d",
-    "status": "confirmed",
-    "ms": 4.8
-   },
-   {
-    "op_id": "maj-034-768853",
-    "status": "confirmed",
-    "ms": 4.6
-   },
-   {
-    "op_id": "maj-035-32e2aa",
-    "status": "confirmed",
-    "ms": 4.8
-   },
-   {
-    "op_id": "maj-036-1acc9b",
-    "status": "confirmed",
-    "ms": 5.2
-   },
-   {
-    "op_id": "maj-037-0b42f6",
-    "status": "confirmed",
-    "ms": 7.9
-   },
-   {
-    "op_id": "maj-038-870ee0",
-    "status": "confirmed",
-    "ms": 5.4
-   },
-   {
-    "op_id": "maj-039-57d271",
-    "status": "confirmed",
-    "ms": 4.2
-   },
-   {
-    "op_id": "maj-040-775a29",
-    "status": "confirmed",
-    "ms": 6.5
-   },
-   {
-    "op_id": "maj-041-2ed121",
-    "status": "confirmed",
-    "ms": 4.3
-   },
-   {
-    "op_id": "maj-042-a4921e",
-    "status": "confirmed",
-    "ms": 4.4
-   },
-   {
-    "op_id": "maj-043-627af8",
-    "status": "confirmed",
-    "ms": 5.9
-   },
-   {
-    "op_id": "maj-044-8b91c5",
-    "status": "confirmed",
-    "ms": 5.4
-   },
-   {
-    "op_id": "maj-045-e59445",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-046-a07a45",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-047-2c3cee",
-    "status": "confirmed",
-    "ms": 4.2
-   },
-   {
-    "op_id": "maj-048-d5d25b",
-    "status": "confirmed",
-    "ms": 6.0
-   },
-   {
-    "op_id": "maj-049-a49b26",
-    "status": "confirmed",
-    "ms": 4.9
-   },
-   {
-    "op_id": "maj-050-a12218",
-    "status": "confirmed",
-    "ms": 5.9
-   },
-   {
-    "op_id": "maj-051-8fd901",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-052-648240",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-053-69f6da",
-    "status": "confirmed",
-    "ms": 4.6
-   },
-   {
-    "op_id": "maj-054-e42890",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-055-f13238",
-    "status": "confirmed",
-    "ms": 5.4
-   },
-   {
-    "op_id": "maj-056-9b59ba",
-    "status": "confirmed",
-    "ms": 8.9
-   },
-   {
-    "op_id": "maj-057-9af80d",
-    "status": "confirmed",
-    "ms": 4.6
-   },
-   {
-    "op_id": "maj-058-26f440",
-    "status": "confirmed",
-    "ms": 4.4
-   },
-   {
-    "op_id": "maj-059-3c76ff",
-    "status": "confirmed",
-    "ms": 4.6
-   },
-   {
-    "op_id": "maj-060-522c44",
-    "status": "confirmed",
-    "ms": 4.8
-   },
-   {
-    "op_id": "maj-061-197acb",
-    "status": "confirmed",
-    "ms": 5.2
-   },
-   {
-    "op_id": "maj-062-9348f2",
-    "status": "confirmed",
-    "ms": 6.6
-   },
-   {
-    "op_id": "maj-063-13fbe3",
-    "status": "confirmed",
-    "ms": 4.7
-   },
-   {
-    "op_id": "maj-064-98f52e",
+    "op_id": "maj-014-9a5f4b",
     "status": "confirmed",
     "ms": 6.1
    },
    {
-    "op_id": "maj-065-e98a47",
+    "op_id": "maj-015-4dc15e",
     "status": "confirmed",
-    "ms": 4.2
+    "ms": 6.1
    },
    {
-    "op_id": "maj-066-ef780a",
+    "op_id": "maj-016-d28e64",
     "status": "confirmed",
-    "ms": 4.8
+    "ms": 10.5
    },
    {
-    "op_id": "maj-067-3870dd",
+    "op_id": "maj-017-850d35",
     "status": "confirmed",
-    "ms": 5.0
+    "ms": 5.5
    },
    {
-    "op_id": "maj-068-1dcc6f",
+    "op_id": "maj-018-02c1aa",
+    "status": "confirmed",
+    "ms": 5.5
+   },
+   {
+    "op_id": "maj-019-9fa153",
+    "status": "confirmed",
+    "ms": 4.9
+   },
+   {
+    "op_id": "maj-020-174b25",
     "status": "confirmed",
     "ms": 4.6
    },
    {
-    "op_id": "maj-069-3b5351",
+    "op_id": "maj-021-cc920e",
+    "status": "confirmed",
+    "ms": 5.3
+   },
+   {
+    "op_id": "maj-022-a1d4d7",
+    "status": "confirmed",
+    "ms": 6.9
+   },
+   {
+    "op_id": "maj-023-fa4e20",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-024-4550fb",
+    "status": "confirmed",
+    "ms": 7.6
+   },
+   {
+    "op_id": "maj-025-784601",
+    "status": "confirmed",
+    "ms": 5.8
+   },
+   {
+    "op_id": "maj-026-74e3eb",
+    "status": "confirmed",
+    "ms": 5.5
+   },
+   {
+    "op_id": "maj-027-47683c",
+    "status": "confirmed",
+    "ms": 5.8
+   },
+   {
+    "op_id": "maj-028-19840d",
+    "status": "confirmed",
+    "ms": 7.8
+   },
+   {
+    "op_id": "maj-029-839e6f",
+    "status": "confirmed",
+    "ms": 5.8
+   },
+   {
+    "op_id": "maj-030-4dbd93",
+    "status": "confirmed",
+    "ms": 5.2
+   },
+   {
+    "op_id": "maj-031-242d3c",
+    "status": "confirmed",
+    "ms": 5.6
+   },
+   {
+    "op_id": "maj-032-9fbe14",
+    "status": "confirmed",
+    "ms": 7.8
+   },
+   {
+    "op_id": "maj-033-8b0a27",
+    "status": "confirmed",
+    "ms": 5.5
+   },
+   {
+    "op_id": "maj-034-37e680",
+    "status": "confirmed",
+    "ms": 5.4
+   },
+   {
+    "op_id": "maj-035-47be65",
+    "status": "confirmed",
+    "ms": 7.0
+   },
+   {
+    "op_id": "maj-036-fae546",
+    "status": "confirmed",
+    "ms": 5.3
+   },
+   {
+    "op_id": "maj-037-2eb017",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-038-17c050",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-039-212e00",
+    "status": "confirmed",
+    "ms": 5.5
+   },
+   {
+    "op_id": "maj-040-ca1ddf",
+    "status": "confirmed",
+    "ms": 6.6
+   },
+   {
+    "op_id": "maj-041-8d7bb2",
+    "status": "confirmed",
+    "ms": 6.4
+   },
+   {
+    "op_id": "maj-042-c1a91a",
+    "status": "confirmed",
+    "ms": 5.4
+   },
+   {
+    "op_id": "maj-043-69662a",
+    "status": "confirmed",
+    "ms": 5.3
+   },
+   {
+    "op_id": "maj-044-85eab3",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-045-1af77c",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-046-6e5fe4",
+    "status": "confirmed",
+    "ms": 6.1
+   },
+   {
+    "op_id": "maj-047-0c9928",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-048-148eef",
+    "status": "confirmed",
+    "ms": 8.7
+   },
+   {
+    "op_id": "maj-049-b940b5",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-050-77f0cc",
+    "status": "confirmed",
+    "ms": 6.3
+   },
+   {
+    "op_id": "maj-051-631cf3",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-052-f810e2",
+    "status": "confirmed",
+    "ms": 6.2
+   },
+   {
+    "op_id": "maj-053-c63ba5",
+    "status": "confirmed",
+    "ms": 5.3
+   },
+   {
+    "op_id": "maj-054-dfb012",
+    "status": "confirmed",
+    "ms": 7.4
+   },
+   {
+    "op_id": "maj-055-54fdc7",
+    "status": "confirmed",
+    "ms": 6.0
+   },
+   {
+    "op_id": "maj-056-019ea0",
+    "status": "confirmed",
+    "ms": 7.2
+   },
+   {
+    "op_id": "maj-057-0fda07",
+    "status": "confirmed",
+    "ms": 6.2
+   },
+   {
+    "op_id": "maj-058-6ba9ef",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-059-120df2",
+    "status": "confirmed",
+    "ms": 5.7
+   },
+   {
+    "op_id": "maj-060-c261ff",
+    "status": "confirmed",
+    "ms": 7.5
+   },
+   {
+    "op_id": "maj-061-3a24ad",
+    "status": "confirmed",
+    "ms": 6.1
+   },
+   {
+    "op_id": "maj-062-255cb8",
+    "status": "confirmed",
+    "ms": 5.1
+   },
+   {
+    "op_id": "maj-063-119a9c",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-064-fa7374",
+    "status": "confirmed",
+    "ms": 6.7
+   },
+   {
+    "op_id": "maj-065-1c1172",
     "status": "confirmed",
     "ms": 5.9
+   },
+   {
+    "op_id": "maj-066-ed4550",
+    "status": "confirmed",
+    "ms": 5.0
+   },
+   {
+    "op_id": "maj-067-afc948",
+    "status": "confirmed",
+    "ms": 7.5
+   },
+   {
+    "op_id": "maj-068-0f7785",
+    "status": "confirmed",
+    "ms": 5.6
+   },
+   {
+    "op_id": "maj-069-15c2d3",
+    "status": "confirmed",
+    "ms": 5.8
    }
   ],
   "primary_samples": [
    [
-    1795929645.321007,
+    1796263327.710651,
     100,
     0
    ],
    [
-    1795929645.3719394,
+    1796263327.7626498,
     99,
     1
    ],
    [
-    1795929645.4228263,
+    1796263327.814461,
     98,
     2
    ],
    [
-    1795929645.473733,
+    1796263327.8657713,
     97,
     3
    ],
    [
-    1795929645.5245514,
+    1796263327.917454,
     96,
     4
    ],
    [
-    1795929645.5755086,
+    1796263327.9688606,
     95,
     5
    ],
    [
-    1795929645.6263068,
+    1796263328.0200915,
     94,
     6
    ],
    [
-    1795929645.677173,
+    1796263328.071441,
     93,
     7
    ],
    [
-    1795929645.727977,
+    1796263328.1229937,
     92,
     8
    ],
    [
-    1795929645.7786896,
+    1796263328.1746871,
     91,
     9
    ],
    [
-    1795929645.8296416,
+    1796263328.2262497,
+    91,
+    9
+   ],
+   [
+    1796263328.2778258,
     90,
     10
    ],
    [
-    1795929645.880309,
+    1796263328.3294802,
     89,
     11
    ],
    [
-    1795929645.9309025,
+    1796263328.3807065,
     88,
     12
    ],
    [
-    1795929645.9818075,
-    88,
-    12
-   ],
-   [
-    1795929646.032897,
+    1796263328.4323697,
     87,
     13
    ],
    [
-    1795929646.0838747,
+    1796263328.484119,
     86,
     14
    ],
    [
-    1795929646.134813,
+    1796263328.535919,
     85,
     15
    ],
    [
-    1795929646.18551,
+    1796263328.5875022,
     84,
     16
    ],
    [
-    1795929646.2363024,
+    1796263328.6389205,
     83,
     17
    ],
    [
-    1795929646.2871494,
+    1796263328.6901817,
     82,
     18
    ],
    [
-    1795929646.3380158,
+    1796263328.7409742,
     81,
     19
    ],
    [
-    1795929646.3887715,
+    1796263328.7917845,
+    81,
+    19
+   ],
+   [
+    1796263328.8436818,
     80,
     20
    ],
    [
-    1795929646.439677,
+    1796263328.8953834,
     79,
     21
    ],
    [
-    1795929646.4906046,
+    1796263328.947167,
     78,
     22
    ],
    [
-    1795929646.5413215,
+    1796263328.9982374,
     77,
     23
    ],
    [
-    1795929646.591914,
+    1796263329.0497475,
     76,
     24
    ],
    [
-    1795929646.6427362,
-    76,
-    24
-   ],
-   [
-    1795929646.6937795,
+    1796263329.101396,
     75,
     25
    ],
    [
-    1795929646.7448702,
+    1796263329.152491,
     74,
     26
    ],
    [
-    1795929646.7957842,
+    1796263329.2036693,
     73,
     27
    ],
    [
-    1795929646.8467844,
+    1796263329.2548237,
     72,
     28
    ],
    [
-    1795929646.897683,
+    1796263329.3061867,
     71,
     29
    ],
    [
-    1795929646.9485548,
+    1796263329.357269,
+    71,
+    29
+   ],
+   [
+    1796263329.408941,
     70,
     30
    ],
    [
-    1795929647.0003114,
+    1796263329.4606385,
     69,
     31
    ],
    [
-    1795929647.051186,
+    1796263329.51228,
     68,
     32
    ],
    [
-    1795929647.1019244,
+    1796263329.5640693,
     67,
     33
    ],
    [
-    1795929647.15267,
+    1796263329.6155326,
     66,
     34
    ],
    [
-    1795929647.2033548,
+    1796263329.667076,
     65,
     35
    ],
    [
-    1795929647.253935,
-    65,
-    35
-   ],
-   [
-    1795929647.3047843,
+    1796263329.7186399,
     64,
     36
    ],
    [
-    1795929647.3556392,
+    1796263329.7698472,
     63,
     37
    ],
    [
-    1795929647.4063604,
+    1796263329.821216,
     62,
     38
    ],
    [
-    1795929647.4573154,
+    1796263329.872858,
     61,
     39
    ],
    [
-    1795929647.5082057,
+    1796263329.9239423,
     60,
     40
    ],
    [
-    1795929647.5591235,
+    1796263329.9751503,
+    60,
+    40
+   ],
+   [
+    1796263330.027016,
     59,
     41
    ],
    [
-    1795929647.6098897,
+    1796263330.0783014,
     58,
     42
    ],
    [
-    1795929647.6607482,
+    1796263330.1298723,
     57,
     43
    ],
    [
-    1795929647.7117794,
+    1796263330.1813786,
     56,
     44
    ],
    [
-    1795929647.7627459,
+    1796263330.2329118,
     55,
     45
    ],
    [
-    1795929647.8133206,
+    1796263330.2844613,
     54,
     46
    ],
    [
-    1795929647.8640974,
-    54,
-    46
-   ],
-   [
-    1795929647.91513,
+    1796263330.3361046,
     53,
     47
    ],
    [
-    1795929647.9662733,
+    1796263330.3876362,
     52,
     48
    ],
    [
-    1795929648.0173178,
+    1796263330.4388888,
     51,
     49
    ],
    [
-    1795929648.0684702,
+    1796263330.4903884,
     50,
     50
    ],
    [
-    1795929648.1195126,
+    1796263330.5412934,
     49,
     51
    ],
    [
-    1795929648.1705317,
+    1796263330.5923107,
+    49,
+    51
+   ],
+   [
+    1796263330.6440861,
     48,
     52
    ],
    [
-    1795929648.2216103,
+    1796263330.6957493,
     47,
     53
    ],
    [
-    1795929648.2727442,
+    1796263330.7475858,
     46,
     54
    ],
    [
-    1795929648.3236673,
+    1796263330.7992418,
     45,
     55
    ],
    [
-    1795929648.3745985,
+    1796263330.8510017,
     44,
     56
    ],
    [
-    1795929648.4254203,
+    1796263330.9020379,
     43,
     57
    ],
    [
-    1795929648.4760633,
-    43,
-    57
-   ],
-   [
-    1795929648.5272365,
+    1796263330.9531481,
     42,
     58
    ],
    [
-    1795929648.5784051,
+    1796263331.00467,
     41,
     59
    ],
    [
-    1795929648.6294208,
+    1796263331.0561671,
     40,
     60
    ],
    [
-    1795929648.680781,
+    1796263331.1072078,
     39,
     61
    ],
    [
-    1795929648.7319033,
+    1796263331.1583157,
+    39,
+    61
+   ],
+   [
+    1796263331.2100048,
     38,
     62
    ],
    [
-    1795929648.7831123,
+    1796263331.2613661,
     37,
     63
    ],
    [
-    1795929648.8342066,
+    1796263331.313269,
     36,
     64
    ],
    [
-    1795929648.8849978,
+    1796263331.364873,
     35,
     65
    ],
    [
-    1795929648.9357166,
+    1796263331.4165962,
     34,
     66
    ],
    [
-    1795929648.986477,
+    1796263331.467757,
     33,
     67
    ],
    [
-    1795929649.0372782,
+    1796263331.5187955,
     32,
     68
    ],
    [
-    1795929649.0879757,
+    1796263331.5700266,
     31,
     69
    ],
    [
-    1795929649.1387515,
-    31,
-    69
-   ],
-   [
-    1795929649.1895833,
+    1796263331.6211011,
     30,
     70
    ],
    [
-    1795929649.240732,
+    1796263331.6727955,
     30,
     70
    ],
    [
-    1795929649.292069,
+    1796263331.7243333,
     30,
     70
    ],
    [
-    1795929649.3432765,
+    1796263331.7758543,
     30,
     70
    ],
    [
-    1795929649.39521,
+    1796263331.8271725,
     30,
     70
    ],
    [
-    1795929649.4468527,
+    1796263331.8789368,
     30,
     70
    ],
    [
-    1795929649.4986742,
+    1796263331.9305248,
     30,
     70
    ],
    [
-    1795929649.5501301,
+    1796263331.9833627,
     30,
     70
    ],
    [
-    1795929649.6027057,
+    1796263332.035347,
     30,
     70
    ],
    [
-    1795929649.6538043,
+    1796263332.0864053,
     30,
     70
    ],
    [
-    1795929649.7051363,
+    1796263332.1376002,
     30,
     70
    ],
    [
-    1795929649.7564926,
+    1796263332.1893177,
     30,
     70
    ],
    [
-    1795929649.8076735,
+    1796263332.2406473,
     30,
     70
    ],
    [
-    1795929649.858912,
+    1796263332.292362,
     30,
     70
    ],
    [
-    1795929649.9107342,
+    1796263332.3442826,
     30,
     70
    ],
    [
-    1795929649.96253,
+    1796263332.3962479,
     30,
     70
    ],
    [
-    1795929650.014197,
+    1796263332.4479277,
     30,
     70
    ],
    [
-    1795929650.0655358,
+    1796263332.4990177,
     30,
     70
    ],
    [
-    1795929650.1164885,
+    1796263332.550245,
     30,
     70
    ],
    [
-    1795929650.1687648,
+    1796263332.601341,
     30,
     70
    ],
    [
-    1795929650.220093,
+    1796263332.6526,
     30,
     70
    ],
    [
-    1795929650.2727404,
+    1796263332.7038429,
     30,
     70
    ],
    [
-    1795929650.3245742,
+    1796263332.7560916,
     30,
     70
    ],
    [
-    1795929650.3758535,
+    1796263332.8077838,
     30,
     70
    ],
    [
-    1795929650.4273648,
+    1796263332.8594537,
     30,
     70
    ],
    [
-    1795929650.4783964,
+    1796263332.9106135,
     30,
     70
    ],
    [
-    1795929650.529603,
+    1796263332.9622965,
     30,
     70
    ],
    [
-    1795929650.5811267,
+    1796263333.0138564,
     30,
     70
    ],
    [
-    1795929650.6322012,
+    1796263333.066223,
     30,
     70
    ],
    [
-    1795929650.6839511,
+    1796263333.1173692,
     30,
     70
    ],
    [
-    1795929650.7352774,
+    1796263333.1689942,
     30,
     70
    ],
    [
-    1795929650.786483,
+    1796263333.22009,
     30,
     70
    ],
    [
-    1795929650.837872,
+    1796263333.2714462,
     30,
     70
    ],
    [
-    1795929650.8887208,
+    1796263333.3225567,
     30,
     70
    ],
    [
-    1795929650.9396951,
+    1796263333.3741796,
     30,
     70
    ],
    [
-    1795929650.990678,
+    1796263333.4258502,
     30,
     70
    ],
    [
-    1795929651.041832,
+    1796263333.4772513,
     30,
     70
    ],
    [
-    1795929651.093104,
+    1796263333.528724,
     30,
     70
    ],
    [
-    1795929651.1442528,
+    1796263333.5803766,
     30,
     70
    ],
    [
-    1795929651.1959503,
+    1796263333.6321251,
     30,
     70
    ],
    [
-    1795929651.2477176,
-    30,
-    70
-   ],
-   [
-    1795929651.2996511,
-    30,
-    70
-   ],
-   [
-    1795929651.3509197,
+    1796263333.6835227,
     30,
     70
    ]
@@ -1676,9 +1554,6 @@
  },
  "stats": {
   "outbox_pending": 0,
-  "outbox_pending_by_operation": {},
-  "primary_reachable": false,
-  "primary_unreachable_since": "2026-11-29T05:20:45.855Z",
   "replay": {
    "release": {
     "applied": 0,
